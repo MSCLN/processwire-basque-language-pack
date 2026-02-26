@@ -1,0 +1,33 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeInteger.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeinteger-module",
+    "translations": {
+        "91c09f074736481876ccf2f97e04ed07": {
+            "text": "Hutsik eta 0 baliokideak al dira?"
+        },
+        "e128ed87f9f0d6401b081dd75b2dad03": {
+            "text": "Honek ProcessWirek datu-baseko bilaketa-eragiketetan orrialdeak nola bilatzen dituen eragiten du."
+        },
+        "07be370e5cef3ea5961cdf07cb34f390": {
+            "text": "0 eta hutsik baliokideak badira (Bai aukera), orduan eremua=0 edo eremua=\"\" bilaketek emaitza berdinak emango dituzte."
+        },
+        "33865caeae8ea654a7fef819270e40b3": {
+            "text": "Baliokideak ez badira (Ez aukera), orduan **eremua=0** bilaketak 0 balioa duten eremuekin bakarrik egingo du bat, eta **eremua=\"\"** bilaketak baliorik ez duten eremuekin bakarrik."
+        },
+        "47ae95efefc63fa28854884d8c871228": {
+            "text": "Beste adibide bat: Bai aukerarekin **eremua<1** bilaketak 0 balioarekin eta baliorik gabekoekin egingo du bat, eta Ez aukerarekin, 0rekin bakarrik."
+        },
+        "50c5d87b02ad1694c7b4603240402ef9": {
+            "text": "Bai - Hutsik eta 0 baliokideak dira"
+        },
+        "dce91550511a9cfef6fe1bc4d2e93b1b": {
+            "text": "Ez - Hutsik eta 0k esanahi desberdinak dituzte"
+        },
+        "31ce3cdcd67850870b616f75b555bbc5": {
+            "text": "Balio lehenetsia"
+        },
+        "40adc22d3ad8d2d7a5e2b17a44ac2658": {
+            "text": "Balio hori eremu honetarako balio lehenetsi gisa esleitzen da sortu berri diren orrialdeetan. Ez die eragiten lehendik dauden orrialdeei."
+        }
+    }
+}

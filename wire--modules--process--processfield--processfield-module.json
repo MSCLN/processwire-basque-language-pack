@@ -1,0 +1,534 @@
+{
+    "file": "wire\/modules\/Process\/ProcessField\/ProcessField.module",
+    "textdomain": "wire--modules--process--processfield--processfield-module",
+    "translations": {
+        "c9cc8cce247e49bae79f15173ce97354": {
+            "text": "Gorde"
+        },
+        "72d6d7a1885885bb55a565fd1070581a": {
+            "text": "Inportazioa"
+        },
+        "0095a9fa74d1713e43e370a7d7846224": {
+            "text": "Esportazioa"
+        },
+        "8cd0d0c99b062b3d22e8c7188ba33ab2": {
+            "text": "Erakutsi denak"
+        },
+        "f3f43e30c8c7d78c6ac0173515e57a00": {
+            "text": "Iragazkiak"
+        },
+        "89872ab3eb9af52f34b4dd82077758fc": {
+            "text": "Iragazi txantiloiaren arabera"
+        },
+        "410267bd4e3c99784bab90c5e64b5209": {
+            "text": "Hautatzen denean, txantiloi zehatz baten eremuak bakarrik erakutsiko dira. Barne-eremuak ere erakusten dira txantiloi bidez iragazten denean. Izartxoak (*) sistemako txantiloiak adierazten ditu."
+        },
+        "363746a770985e537565b276b37c438e": {
+            "text": "Txantiloi honetako eremuak erakusten: %s"
+        },
+        "a81c2112e97c64099ff86d5b97cb13c6": {
+            "text": "Txantiloiko eremuak"
+        },
+        "d9a45316e3230df36980cf6ab8983485": {
+            "text": "Iragazi eremu motaren arabera"
+        },
+        "db2b4f5915e2053955edfec38776a17f": {
+            "text": "Zehazten denean, hautatutako motako eremuak bakarrik erakutsiko dira. Barne-eremuak ere erakusten dira eremu motaren arabera iragazten denean."
+        },
+        "cca90d2e0854b62dc0c77ad0e1679be4": {
+            "text": "%s motako eremuak erakusten"
+        },
+        "380f82872d1eb16c53b69ce4cfb45c9f": {
+            "text": "Erakutsi barne-eremuak?"
+        },
+        "2a7b956033d031e555889f8ddd52754f": {
+            "text": "Aktibatzen denean, barne-eremuak ere erakutsiko dira. Horien artean daude sistemako eremuak eta eremu iraunkorrak. Sistemako eremuak beharrezkoak dira sistemarentzat eta ezin dira ezabatu edo izena aldatu. Eremu iraunkorrak txantiloi batetik kendu ezin direnak dira. Eremu hauek ProcessWire-k barne-erabilerarako erabiltzen ditu."
+        },
+        "1535d0228ba3626bad19ec55142ffcc6": {
+            "text": "Eremu guztiak erakusten, barnekoak eta iraunkorrak barne."
+        },
+        "4cca2a863deef0fc4de9115b9164537b": {
+            "text": "Etiketarik gabea"
+        },
+        "288fc0452049b753c8a75464d299ffe3": {
+            "text": "Ez dago zure iragazkiarekin bat datorren eremurik"
+        },
+        "94f0fa1e6b7f766dc6432b4d8fd960ae": {
+            "text": "Berri emandako egiaztapen-eremua:"
+        },
+        "64348e0f887e58c6002080b6153add90": {
+            "text": "Taulako errenkada umezurtz %d aurkitu dira"
+        },
+        "4fd5d5323fc3d2535f351e46ba740d3c": {
+            "text": "... eta horrela..."
+        },
+        "bd5aef6293f875aa908466a69c08a14a": {
+            "text": "Ez da arazorik aurkitu %s eremuarentzat"
+        },
+        "8334c41e37dbbfb061177998028c6d0d": {
+            "text": "Propietate ezezagunak"
+        },
+        "50092a77c044bc5d91bb703429c29157": {
+            "text": "Konfigurazioan zehar sarbiderik izan ez duten propietate hauek aurkitu dira eremu honetan. Batzuetan horrek esan nahi du propietateak jada ez direla erabiltzen. Markatu ezabatu nahi duzun propietate bakoitzaren ondoko laukia. Ziur ez bazaude, ez dago gaizki hor uztea."
+        },
+        "b2ab31c6f8fbc066d4840baa6c081821": {
+            "text": "Balizko propietate ezezagunak aurkitu dira eremu honetan. Begiratu \"Alerta\" fitxa."
+        },
+        "292694f229d9162dd0a6510ff0745d4f": {
+            "text": "Ezabatu taulako errenkada umezurtz %d?"
+        },
+        "4ac3deb7dc60a1b4770ad126c84171f7": {
+            "text": "* Izartxoak adierazten du eremuak balio lehenetsi bat gainidazten ari dela. Pantaila honetan zehazten duzun konfigurazioak balio lehenetsiak gainidazten ditu \"%s\" txantiloiari dagokionez bakarrik."
+        },
+        "c64f8a38fc13441f6cc860a4cbae887a": {
+            "text": "Ezabatu eremua"
+        },
+        "8bcb61f8472471a1619f7bd55e2c9ad2": {
+            "text": "Eremu hau ez dago erabileran eta segurua da ezabatzea."
+        },
+        "1fa78a97c113bed4e867ec21d9ca918f": {
+            "text": "Eremu hau ezin da ezabatu txantiloi bat edo gehiago erabiltzen ari direlako."
+        },
+        "bfacb0dba61ee131e07daaacead869c5": {
+            "text": "Eremuaren oinarrizko ezarpenak"
+        },
+        "ab2e4f95a7971ee8077df62efa20d437": {
+            "text": "Eremu mota hautatu eta gorde ondoren, hautatutako eremu motarako konfigurazio-aukera osagarriak ager daitezke."
+        },
+        "219befd28b6f70d6d0a52f13c6b93772": {
+            "text": "Hau da sarrera-eremuaren gainean agertzen den etiketa. Hutsik uzten bada, izena erabiliko da."
+        },
+        "d421f74dd8c605a337e57a6224f23478": {
+            "text": "Gaia deskribatzen duen informazio osagarria edo edukira sartzeko argibideak."
+        },
+        "983f66857047c1e6fc8878e54c5c9939": {
+            "text": "Bikoiztu\/klonatu eremu hau?"
+        },
+        "ee2d3754b6e7f57898d9d8670f78ae71": {
+            "text": "Aukera aurreratuak"
+        },
+        "817434295a673aed431435658b65d9a7": {
+            "text": "Ikonoa"
+        },
+        "189f63f277cd73395561651753563065": {
+            "text": "Etiketak"
+        },
+        "3df354a032179f36ea493c3df6643ce1": {
+            "text": "Eremu hau eremu-zerrendako beste batzuekin bisualki taldekatu nahi baduzu, sartu hitz bateko etiketa bat. Sartu etiketa bera taldekatu nahi dituzun beste eremu batzuetan. Hainbat etiketa zehazteko, bereizi bakoitza zuriune batekin. Etiketak erabiltzea merezi izan dezake zure guneak eremu asko baditu."
+        },
+        "7f511c25eccff9ce7127eecfb136f443": {
+            "text": "Etiketa bakoitzak hitz bat izan behar du (hitzak bereizteak ondo funtzionatzen du)."
+        },
+        "78bd709db99c927f3a59a1983f18c237": {
+            "text": "Etiketa bat eremu-zerrendan tolestuta agertzeko, gehitu gidoi bat aurretik, adibidez: -kaixo"
+        },
+        "011e30aea1ad8c8e81405e295f032cc8": {
+            "text": "Egiaztatu eremuko datuak"
+        },
+        "494bfa7cbe1a6aaf0e24e92c54664859": {
+            "text": "Eremuan erabiltzen ez diren datuak edo beste optimizazio posible batzuk begiratzen ditu. Arazoak aurkituz gero, Alerta fitxan zuzentzeko aukera izango duzu gorde ondoren."
+        },
+        "89e1299f98120a24c999cdffa860d2cb": {
+            "text": "Ezabatu eremua"
+        },
+        "584afda122df1e41e3a533afdc1b3f6e": {
+            "text": "Eremua gehituta"
+        },
+        "f173ffbd0f010d4e164484785d07b7c1": {
+            "text": "Erabiltzen ez den propietatea ezabatua: %s"
+        },
+        "1d44463bf74c66ac465f0f51cee9a827": {
+            "text": "%d errenkada umezurtz ezabatu dira"
+        },
+        "d4a2d56009360cb3a587f17538631ce9": {
+            "text": "Eremua gordeta"
+        },
+        "2f449cde553921e24ebc7b252209b1dc": {
+            "text": "Eremua klonatuta"
+        },
+        "f2b83b9c6e7b4b10852e2920effd3433": {
+            "text": "Errorea eremu honen klona sortzean"
+        },
+        "e49f1e280534321564ea8d40be20e4d0": {
+            "text": "Aldatu eremu mota: %s"
+        },
+        "a3d843d337eabebe3e81df9bfef414ea": {
+            "text": "Aldatu eremu mota \"%1$s\"-tik \"%2$s\"-ra"
+        },
+        "7d04592612713885f95f51cca38d5708": {
+            "text": "Kontuan izan eremu mota aldatzean datu-basearen eskema aldatzen dela. Eremu mota berria zaharrarekin bateragarria ez bada edo eskema oso desberdina badu, datuak gal daitezke. Ondorioz, datu-basearen babeskopia bat egitea gomendatzen da eremu mota aldatu aurretik."
+        },
+        "cc84c47ce264c6a27bd49ff004d4c555": {
+            "text": "Berretsi eremu motaren aldaketa"
+        },
+        "c2311f219b7dc0a845a537a7a26fa8b3": {
+            "text": "Pasahitz-aldaketa hori egiteaz ziur bazaude, markatu beheko laukia eta bidali inprimaki hau."
+        },
+        "58425be3f17ffb9574fd3e5947653330": {
+            "text": "Mantendu eremuaren konfigurazioa?"
+        },
+        "7d912a6056deaad44add9eda5494d120": {
+            "text": "Markatu lauki hau eremu honen konfigurazio pertsonalizatu guztiak mantentzeko (Xehetasunak eta Sarrera fitxetan). Hau komeni da eremu mota berriak mota zaharraren propietate berak edo antzekoak baditu. Hala ere, beharrezkoa ez den edo soberan dagoen konfigurazio-datuak sor ditzake eremuan. Geroago azter dezakezu hau hemendik: Aurreratua > Egiaztatu eremuko datuak."
+        },
+        "c2fd10d6fa7d3e1e8bd7c83de24c4d95": {
+            "text": "Eremu motaren aldaketa bertan behera utzi da"
+        },
+        "b3dd3da27d2927b5c36e28d771388c7d": {
+            "text": "Eremu mota aldatu da"
+        },
+        "a4ca5edd20d0b5d502ebece575681f58": {
+            "text": "Eremuak"
+        },
+        "4b2bcb0478b24201a7d60fed561d1b42": {
+            "text": "Editatu orrialdeko datuak dituzten eremu bakoitza"
+        },
+        "7cdb55d0d84a64ee84c14621892d8e10": {
+            "text": "Itzuli eremu-zerrendara eremu bat gorde ondoren?"
+        },
+        "503eff76a9f0b3c0c78997aa4370e2f0": {
+            "text": "Lehenespenez, eremu-editorean jarraituko duzu eremu bat gorde ondoren. Horren ordez eremu-zerrendara itzuli nahi baduzu, markatu lauki hau."
+        },
+        "d665a1b10e02b9de8f4115d5b7078976": {
+            "text": "Gehitu eremu berria"
+        },
+        "0b6c421579ca54de1ee2d79df5df6f05": {
+            "text": "Izena"
+        },
+        "83cfa166d441c1b47108e5d6b3f21cbe": {
+            "text": "Etiketa"
+        },
+        "516a15631804c8878a63ecc155a067fa": {
+            "text": "Mota"
+        },
+        "b342aa8cb5e92300b8b0bda3eaf8076d": {
+            "text": "Txantiloiak"
+        },
+        "678cad4866392ed0961cbce7d6ff550d": {
+            "text": "Berez sartu"
+        },
+        "f44c0dcd3537024ab1be348dffe383de": {
+            "text": "sistema"
+        },
+        "46c5d71a7ab758f0ce5b9124cd8c53a4": {
+            "text": "iraunkorra"
+        },
+        "b1100a1a039c319674c740cdc6382e92": {
+            "text": "beharrezkoa"
+        },
+        "06dacbad9c7587cdace10537b20b43ca": {
+            "text": "erakutsi baldin eta..."
+        },
+        "dcd217d86ebc19480f6602a1835f440d": {
+            "text": "Editatu eremua: %s"
+        },
+        "f98b1dd6f292ac2dfa3f8b0f9a8df9b0": {
+            "text": "Gehitu eremu berria"
+        },
+        "cb4e4304ce3fbf227cdae7fecc193fbf": {
+            "text": "Alerta"
+        },
+        "cba80ebc9ff6059cddbf49c3f46172a6": {
+            "text": "Bat ere ez (lehenetsia)"
+        },
+        "1f2b73286f18ea71c594652199e86dff": {
+            "text": "Utzi"
+        },
+        "b2a6343356c7cf0f4c1aae50c2cac1b7": {
+            "text": "Ezabatu"
+        },
+        "a90b5efafea041e94da7fffd2bd530a3": {
+            "text": "Oinarriak"
+        },
+        "0071819b4ba5f6d112dbf1eab7cbe2ae": {
+            "text": "Mota"
+        },
+        "7facb165145d489aeaa6743a6f9f1f55": {
+            "text": "Etiketa"
+        },
+        "9ea1f3769ad9c72e3ebf7de539b53aa1": {
+            "text": "Deskribapena"
+        },
+        "3be3efa6643b5a3f2af79ace0a5145c4": {
+            "text": "Aurreratua"
+        },
+        "e2159a4c36a7a7881992637d1da6e379": {
+            "text": "Sarbidea"
+        },
+        "4b170345be16c4cee0984c08ab54614d": {
+            "text": "honekin erabiltzean: %s"
+        },
+        "113304cf8780906880d1e29935deab16": {
+            "text": "txantiloi honekin erabiltzean: %s"
+        },
+        "f46277b28f420e695210233a9f1401fc": {
+            "text": "mesedez, exekutatu: \"Ekintzak > Egiaztatu eremuko datuak\" %s eremuan"
+        },
+        "d94836b689b2cd95f920084c5f27e770": {
+            "text": "Eremu honen taulan orrialdeekin bat ez datozen edo eremu hau ez duten orrialdeekin bat datozen datu-errenkadak aurkitu ditugu."
+        },
+        "cca387b459a5b38bdc63657a1c52c82b": {
+            "text": "ordezkatu txantiloiaren arabera"
+        },
+        "0ca08f8f4a8a19f7f1ae87c119494327": {
+            "text": "Ordezpenak"
+        },
+        "b98e1358fd47b54afceecd12ace8e18c": {
+            "text": "Honako konfigurazioak gainidatzita daude eremu honetarako adierazitako txantiloien bidez. Markatu edozein lerroren eskuineko laukia ordezpen-ezarpena kentzeko (jatorrizko balioa berrezarriz)."
+        },
+        "be777931cbea33cf8f3a5f5cd994ea93": {
+            "text": "Ordezpen-konfigurazioa eremuaren izen-espaziorako: %s"
+        },
+        "4eea024c6b0c3cd104fe2b37edf668f9": {
+            "text": "Ordezpen-konfigurazioa txantiloirako: %s"
+        },
+        "7d10eb77b41ac086ecfca9a7d417b1c6": {
+            "text": "Ordezpen-konfigurazioa txantiloi bakoitzeko"
+        },
+        "62d09c342e50351059153e99a2fdbb47": {
+            "text": "Ordezpen-konfigurazio bat editatzeko edo beste batzuk gainidazteko, editatu edozein txantiloi eta egin klik eremuaren izenean eremu-zerrendan."
+        },
+        "2452cab12330c0a3ce62f7974eb82ba6": {
+            "text": "Ezabatu testuinguru-ordezpenak"
+        },
+        "7ce33a363647f83aa612fc538dcb8214": {
+            "text": "Honako ezarpenak jatorrizko eremu-ezarpenak gainidazten ari dira eremu hau \"%s\" txantiloiaren testuinguruan erabiltzen denean."
+        },
+        "b5781496c3e514537473d4edd038152a": {
+            "text": "Gainidatzitako edozein balio kentzeko (eta jatorrizko balioa berrezartzeko), markatu kendu edo berrezarri nahi duzun konfigurazio bakoitzaren ondoko laukia."
+        },
+        "4759b9b64d72e5a1a226e72b31ff919e": {
+            "text": "Front-end edizioa"
+        },
+        "349838fb1d851d3e2014b9fe39203275": {
+            "text": "Instalatu"
+        },
+        "b35a1460619c7aebb19fddf043d4953d": {
+            "text": "Mesedez, instalatu hasiera-orrien editorearen modulua front-end eremuak editatu ahal izateko. Instalatu eta berriz kargatu ondoren, itzuli hona aukera gehiago ikusteko."
+        },
+        "927e2bece8a3ee4ce5f53aca157c04ec": {
+            "text": "Erabili ASCII letrak bakarrik (a-z A-Z), zenbakiak (0-9) edo azpiko marrak."
+        },
+        "158b56553ee2e91623b2568e46a4fb82": {
+            "text": "Klonatu lehendik dagoen eremua"
+        },
+        "64a747bce9561ce24781600d47b1cd66": {
+            "text": "Erabilera-oharrak edo sarreraren azpian agertzen den informazio osagarria."
+        },
+        "d3528910cb9ca888a0c859b37fe3cb28": {
+            "text": "Oharrak hemen agertzen dira eta horrela ikusten dira."
+        },
+        "c32404a847502e9920d7582aa7fcd811": {
+            "text": "Gehitu edo kendu eremua txantiloietatik"
+        },
+        "bd4e327785b1573fd5108da2d97210b5": {
+            "text": "Eremu hau behean hautatutako txantiloietan erabiltzen ari da."
+        },
+        "1abe66d94bd2d1029f681142e99454a3": {
+            "text": "Eremu hau ez dago gaur egun inongo txantiloitan erabiltzen."
+        },
+        "50a4257e8c785ebeb46a186bb2c3e08e": {
+            "text": "Eremu hau azkar gehitu edo kendu dezakezu txantiloietatik dagozkion laukiak markatuz edo desmarkatuz eta Gorde klik eginez."
+        },
+        "8e4fd886f63504810bb594b41a48d32b": {
+            "text": "Gorde ondoren hurrengo pantailan gehitzeak eta ezabatzeak berresteko eskatuko zaizu."
+        },
+        "5920c0593225b73a0d667fe26c95d0f7": {
+            "text": "Sistemako %d txantiloiak ez dira erakusten modu aurreratua desgaituta dagoelako."
+        },
+        "4debafe5cde021385dce21b063054b59": {
+            "text": "Eremu hau klonatzeko, sartu sortu nahi duzun eremu berriaren izena."
+        },
+        "ff0d9fae2d1ae47cb2e3c16ce883ed4e": {
+            "text": "Kontuan izan inprimaki hau bidali ondoren klonatutako kopia editatuko duzula."
+        },
+        "94109d0b682a5ee9086924792ab5d349": {
+            "text": "Eremu honen sarbide-kontrola kudeatu nahi duzu?"
+        },
+        "8c234d4afc42f71cef48c0093be30aa5": {
+            "text": "Gaituta dagoenean, eremu honen ikuspena eta edizio-sarbidea muga dezakezu erabiltzaile-rolaren arabera."
+        },
+        "146cec6f36689ef0531abb613c24f68d": {
+            "text": "Zein rolek ikusi edo edita dezakete eremu hau?"
+        },
+        "f66ca574111495a45f458a04c77f3c03": {
+            "text": "Erabiltzaileek orrialdea ikusteko edo editatzeko sarbidea izan behar dute lehenik, baimen hauek aplikagarriak izan daitezen."
+        },
+        "d39bf1bfbc9aef37bb8d6b935d73e53d": {
+            "text": "Laukirik hautatzen ez denean, supererabiltzaileak bakarrik ikusi edo edita dezake eremuaren edukia."
+        },
+        "13944cf77acdf1b9e49f6383c101ae89": {
+            "text": "(denak)"
+        },
+        "f41f3f2472b654b9853580182a36144a": {
+            "text": "Aldatu sarbideak"
+        },
+        "2a154a6134b85f7f936aac0194df1bc0": {
+            "text": "Erakutsi eremua orrialde-editorean ikusgai badago baina editagarria ez bada (erabiltzaileak ikusi dezake baina ez aldatu)"
+        },
+        "8a643d587e2bf89aa615d22c5e9efa6a": {
+            "text": "Egin eremuaren balioa API-tik eskuragarri ikusle ezin bada ere (ikus behean) *"
+        },
+        "517e6c314a1ee61caa35000768dca057": {
+            "text": "Eremu bat ikusgarri ez denean (front-endean irteera-formatua gaituta), $page->%s balioa espero den motako bertsio huts bat izango da, balioa erakustea saihestuz."
+        },
+        "5dab87f5242c802765e397e82db0840b": {
+            "text": "Markatu goiko laukia jokabide hau alde batera uzteko, balioa beti eskuragarri egon dadin. Horrela, edozein sarbide-egiaztapen egin ahal izango duzu."
+        },
+        "d96a1b8071d5f5f8eb8bc96839d85407": {
+            "text": "API-tik eremu honen ikuste-sarbidea honela egiazta dezakezu:"
+        },
+        "ee9fe18e631383755ce658daed18b15e": {
+            "text": "Eremuari ikono bat lotu nahi badiozu, hautatu bat jarraian. Egin klik \"Erakutsi ikono guztiak\" estekan hautapen bisual bat egiteko."
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(kopia)"
+        },
+        "acdd6513356b1414e6d7ec0181240672": {
+            "text": "Klonatutako eremua editatzen ari zara orain."
+        },
+        "48cf9aec9ee1cd5173596f31f65b83e5": {
+            "text": "Eremuaren izena hutsik dago."
+        },
+        "4072bd91cd44efb5ae4ef51a319fbd79": {
+            "text": "Eremu-izenek ASCII letrak, zifrak edo azpiko marrak bakarrik izan ditzakete."
+        },
+        "2d596b898eecf76afa1f7cca2490f219": {
+            "text": "\"%s\" eremu-izena jada erabiltzen ari da"
+        },
+        "d0de87a477316bfd58f0bf2b1ae2d40d": {
+            "text": "\"%s\" eremu-izena hitz erreserbatua da"
+        },
+        "65016ddfb236155b595fb479c695866b": {
+            "text": "Eremu-izenak ezin dira \"_\" edo zifrekin hasi."
+        },
+        "7d21b87f847b61b92648b2050c3c0529": {
+            "text": "Eremu-izena ezin da hizkuntza-izen baten berdina izan"
+        },
+        "71f8bd77c0780518e62960d62ebd72bd": {
+            "text": "Testuinguru-ordezpena ezabatua"
+        },
+        "b9b9ac08c6bde335d1b5758d4dfcd1da": {
+            "text": "Ezabatu \"%1$s\" eremua \"%2$s\" txantiloitik"
+        },
+        "e84730e92daf0ff6f2ff21874c281f4e": {
+            "text": "Berretsi \"%1$s\" eremua \"%2$s\" txantiloitik ezabatzea"
+        },
+        "d3abfd9fce44bd366ad49c2614136c14": {
+            "text": "KONTUZ: Honek eremuarekin lotutako datuak betiko ezabatzea eragingo du."
+        },
+        "cdd2e54d443ebc672c6a53d756e682cd": {
+            "text": "Bidali ondoren, izan pazientzia, eragiketa honek denbora pixka bat har dezake eta."
+        },
+        "501a7415f8881524421e7a19287a2c62": {
+            "text": "Ez dirudi eremu\/txantiloi konbinazio honekin lotutako datu-errenkadarik dagoenik"
+        },
+        "cbf08d0edf67562708d7ce679defc030": {
+            "text": "Mesedez, markatu laukia berresteko."
+        },
+        "4da66962948d7a922e24b9821417f14f": {
+            "text": "Txantiloia: %s"
+        },
+        "8aa6cad0a41ed8f9776dd6a09805c5ae": {
+            "text": "\"%1$s\" eremua \"%2$s\" txantiloiri gehituta"
+        },
+        "968c4c39df4617d7356ee14137658f3f": {
+            "text": "Non gehitu nahi duzu \"%s?\""
+        },
+        "6620d0d6ed9996e374e77091f72102be": {
+            "text": "%s aurretik"
+        },
+        "631a909b3eb785b8b3ae6d4d1a0ed886": {
+            "text": "%s ondoren"
+        },
+        "57a9412e7a9b1f328ffef4cd468dabeb": {
+            "text": "Gehitu lehen eremu gisa"
+        },
+        "c40f632e4b3c69bbd1af89f5c5f5c617": {
+            "text": "Ez gehitu"
+        },
+        "7c88547fdcfb8db979ff8e01a8af3cab": {
+            "text": "Gehitu edo kendu txantiloietatik"
+        },
+        "c7d0e111bad6f0fd32c701944fb16475": {
+            "text": "Berrikusi eta doatu, edo berretsi aldaketak"
+        },
+        "368f6a2142a5d1f203ccd1a9bd8d974f": {
+            "text": "\"%1$s\" eremua \"%2$s\" txantiloiri gehituta \"%3$s\" aurretik"
+        },
+        "43f591d56700e6bc6184a8457711d4ed": {
+            "text": "\"%1$s\" eremua \"%2$s\" txantiloiri gehituta \"%3$s\" ondoren"
+        },
+        "2dc7474fc7cd98da4c757c25d5acd451": {
+            "text": "\"%1$s\" eremua \"%2$s\" txantiloitik ezabatua"
+        },
+        "092a2d93903f42f67e257ba6fb82d6a2": {
+            "text": "Errorea \"%1$s\" eremua \"%2$s\" txantiloitik ezabatzean"
+        },
+        "8db6f3dfa2f2e5da6a736ec49e54f6f9": {
+            "text": "Eremuaren aurkezpena\/ikusgaitasuna"
+        },
+        "722302e393e0ef80cae21af3a433fd64": {
+            "text": "Eremu honetarako baimendutako rolak"
+        },
+        "7c5a8ae55e59746ba619775959127870": {
+            "text": "Eremu hau editatzeko baimendutako rolak"
+        },
+        "b1176bb4251df736f9046c88f2752937": {
+            "text": "Gaitu sarbide-kontrola"
+        },
+        "d8b6bdb4b7004ffa8118daf92c70085d": {
+            "text": "Kendu sarbide-kontrola"
+        },
+        "4ed588740999fc9926706a97d3e6b3ff": {
+            "text": "Egin eremuaren balioaren APIa eskuragarri ikusi ezin denean ere."
+        },
+        "03161f60700feb1e18fcb34de842c31a": {
+            "text": "Egin eremuaren balioa EZ eskuragarri ikusgai ez dagoenean"
+        },
+        "23831f621c230fae228ca5bccd05b83e": {
+            "text": "Erakutsi orrialde-editorean editagarria ez bada ere"
+        },
+        "7a3d219a780c47deeba29f396adfc6d0": {
+            "text": "Ezkutatu orrialde-editorean editatu ezin denean"
+        },
+        "bcb2ce4355834a060bef50afb9127603": {
+            "text": "Seriekoa"
+        },
+        "a360c947f7ea8bd51220987c073edf15": {
+            "text": "Konfigurazioa"
+        },
+        "f4aa6607ad257caa74e12b30eab4b8c6": {
+            "text": "Ordezpena"
+        },
+        "0255524701bd52455b1ae33bf39818ff": {
+            "text": "Kendu ezarpena"
+        },
+        "a698a809093ad1c25ea277ff03ae5fc7": {
+            "text": "Ekintzak"
+        },
+        "995ed8becc596409849c6a652fbf5cd4": {
+            "text": "Betetako orrialdeak"
+        },
+        "ceb446e97d336c84d1f870ce7840e4ba": {
+            "text": "Datu-errenkadak"
+        },
+        "99dc52a2961a9de2d42d6dbd498b0103": {
+            "text": "Eremu %d gehituta"
+        },
+        "46b6c6eede6b98b8ac580770f6215f35": {
+            "text": "%d eremu gehituta"
+        },
+        "0ecf1cc5ca067272faabd8c0900efe68": {
+            "text": "Eremu %d aldatuta"
+        },
+        "18e7924633aa136c8b5ba3827b3f7058": {
+            "text": "%d eremu aldatuta"
+        },
+        "c869dd452643fae1887833d527dc86d0": {
+            "text": "Honek datu-errenkada %d ere ezabatuko du."
+        },
+        "59da98ece56eec26f5f9edd6f051da0b": {
+            "text": "Honek datu-errenkada %d ere ezabatuko ditu."
+        }
+    }
+}

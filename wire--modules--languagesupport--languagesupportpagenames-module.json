@@ -1,0 +1,30 @@
+{
+    "file": "wire\/modules\/LanguageSupport\/LanguageSupportPageNames.module",
+    "textdomain": "wire--modules--languagesupport--languagesupportpagenames-module",
+    "translations": {
+        "ae739a236065a45c64ad51aacb19498c": {
+            "text": "Aktibo?"
+        },
+        "35b837a5674ea74e192fc0fa8b68f46c": {
+            "text": "Orrialde-zenbakiaren aurrizkia paginaziorako"
+        },
+        "5b5fec43bb1313c56d2e944d9567cd96": {
+            "text": "Hizkuntza lehenetsiaren hasiera-orriaren URL-a erroko URL bera da?"
+        },
+        "6fbae724946d15c837d8d88af35ed18c": {
+            "text": "Hautatu **Bai** hizkuntza lehenetsiaren hasiera-orria erroko URL-ak **\/** ematea nahi baduzu (gomendatua). Hautatu **Ez** erroko URL-ak **\/izena\/**-ra berbideratzea nahi baduzu (non \/izena\/ zure hasiera-orriaren hizkuntza lehenetsiaren izena den)."
+        },
+        "fccde8e7592dffb93fe985bc462771c0": {
+            "text": "Konfigurazio honek hasiera-orriaren jokabideari bakarrik eragiten dio. Ez hautatzen baduzu, ziurtatu behar duzu hasiera-orriak izen bat definituta duela hizkuntza lehenetsirako."
+        },
+        "ff88cd079dc8d2fb836b8807f5d266a4": {
+            "text": "Bai - Erroko URL-ak hizkuntza lehenetsiaren hasiera-orria ematen du (gomendatua)"
+        },
+        "f1bd84fbcee1b287fe538f7df1cbd700": {
+            "text": "Ez - Erroko URL-ak berbideratzea egiten du hona: \/Izena\/"
+        },
+        "68d765216e3092d42524f9f6f14ce93c": {
+            "text": "Orrialde-zenbakia hitz honi gehitzen zaio hizkuntza honetako URL paginatuetan. Uzten bada, \"%s\" erabiliko da."
+        }
+    }
+}

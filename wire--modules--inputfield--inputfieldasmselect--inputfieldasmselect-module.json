@@ -1,0 +1,21 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldAsmSelect\/InputfieldAsmSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldasmselect--inputfieldasmselect-module",
+    "translations": {
+        "0c4cf3dd938578951cefc0c5503f4939": {
+            "text": "AsmHautapena"
+        },
+        "74c0ecf830d7e594ea8491c932418590": {
+            "text": "Hautapen anitza, hobekuntza progresiboa hautapen anitzerako"
+        },
+        "74e906bc8df82271d879cf0df37fc13c": {
+            "text": "Lotu hautatutako orrialdeak orrialde-editorearekin?"
+        },
+        "341aefc07b2236054d74eb4c5b312c8a": {
+            "text": "Aktibatuta dagoenean, hautatutako etiketak lotu egingo dira hautatutako orrialdea editatzeko."
+        },
+        "16de616a3ba1c1801d425dacdd28aff6": {
+            "text": "Bai (leiho modalean)"
+        }
+    }
+}

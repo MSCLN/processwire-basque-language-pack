@@ -1,0 +1,36 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeModule.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypemodule-module",
+    "translations": {
+        "40e27ece1fd60ce7081fd3084e866820": {
+            "text": "Modulu motak"
+        },
+        "e4b9c7449faedd6b2667e3db22d04cc1": {
+            "text": "Berrikusi eremu honetan hautagarri izan daitezkeen modulu-mota guztiak."
+        },
+        "4aa842af483898d272ce5ea136a446d3": {
+            "text": "Bihurtu eremu hau hautatutako moduluaren instantzia?"
+        },
+        "1d4b3399eb44d29f0188147089a9fb8a": {
+            "text": "Markatuta badago, eremuaren balioa hautatutako moduluaren benetako instantzia bat izango da. Markatu gabe badago, eremuaren balioa moduluaren klase-izena duen kate bat izango da."
+        },
+        "bbddef2b960b6e14a0c9510c2312192e": {
+            "text": "Aukeren etiketa"
+        },
+        "0900a3f6adfa931e0130c02c436e7e7f": {
+            "text": "Moduluaren klase-izena"
+        },
+        "335fdfd0673e7e457d51384f686b00dc": {
+            "text": "Moduluaren izenburua"
+        },
+        "a749642e2afeea63aac9d550e51abf64": {
+            "text": "Sarrera mota"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Hautatu"
+        },
+        "d5a4c326398e96cdf97b6d4a3cc300c1": {
+            "text": "Aukera-botoia"
+        }
+    }
+}

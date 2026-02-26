@@ -1,0 +1,48 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeURL.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeurl-module",
+    "translations": {
+        "b38bb5008cd8427aae4e9a8612183a6f": {
+            "text": "\"HTML entitate-kodetzailea\" formatua gomendatzen da URL eremuetarako."
+        },
+        "ab86e8efb5aa46bdab329fa44f7125fc": {
+            "text": "Baimendu URL erlatibo\/lokalak hasieran \"http:\/\/\" izan gabe?"
+        },
+        "d1280d091f34a15c77f4145110d7f94d": {
+            "text": "Eskema eta domeinurik ez dutenak dira URL lokal\/erlatiboak."
+        },
+        "c4c54678f0d612f89caacaab99768f81": {
+            "text": "Gehitu gunearen erro-bidea URL lokal\/erlatiboei?"
+        },
+        "9d6ce819c098e5c4a7b3464cadbd028a": {
+            "text": "Aukera honek gunearen erro-bidea gehituko dio automatikoki barra batekin hasten den edozein URLri, adibidez \/bidea\/esteka\/. Hau erabilgarria da zure gunea azpidirektorio batetik exekutatzen bada, ez baituzu azpidirektorio hori sartu beharko eremu honetan idazten ditun URL-etan. Gunea domeinu baten errora (edo beste azpidirektorio batera) mugitzen baduzu, ez zara hautsitako URL-ez arduratu beharko. Aukera hau gaituta, idatzi beti URL-ak gunea domeinu baten errotik exekutatzen ari balitz bezala, azpidirektorio batetik exekutatzen den ala ez alde batera utzita. Jakina, horrek aurreko eremuan URL lokalak\/erlatiboak baimentzeko 'Bai' hautatu baduzu bakarrik balio du. Garatzaileek kontuan izan dezakete, halaber, aukera hau orrialdean outputFormatting aktibatuta dagoenean bakarrik aplikatzen dela."
+        },
+        "ae91f58b191e424e0eaf9022fd5407e9": {
+            "text": "URL-ak ez hautustea bermatzen du gunea azpidirektorio batetik errora mugitzean (adibiderik ohikoena)."
+        },
+        "0ac82d10c1ddd050079962481c40f54f": {
+            "text": "URL bat gordetzen duen eremua"
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Bai"
+        },
+        "bafd7322c6e97d25b6299b5d6fe8920b": {
+            "text": "Ez"
+        },
+        "7a51839f06248c613d3b07007f4fc05d": {
+            "text": "URL hau irteerarako erabiltzen bada, biziki gomendatzen da Xehetasunak fitxako \"Testu-formateatzaileak\" atalean \"HTML entitate-kodetzailea\" hautatzea."
+        },
+        "00b2e08d975238a3563e783aa19811fd": {
+            "text": "Baimendu domeinu-izen nazioartekotuak (IDN)?"
+        },
+        "05e7ec04e65f559e191ad8a7c4a02b03": {
+            "text": "Gaituta dagoenean, ASCII ez diren domeinu-izenak baimentzen dira."
+        },
+        "e8e4b5ed6eb1c0a268c7587be6ca66e7": {
+            "text": "Baimendu komatxo bakunak \/ bikoitzak URL-etan?"
+        },
+        "1b6f57a9eab52d70bc2fff5321da54fb": {
+            "text": "Gaituta dagoenean, erabat ziur egon behar duzu URL horiek \"entity decoded\" daudela markatzean erabiltzen direnean."
+        }
+    }
+}

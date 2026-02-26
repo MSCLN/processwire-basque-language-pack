@@ -1,0 +1,60 @@
+{
+    "file": "wire\/modules\/Process\/ProcessPageClone.module",
+    "textdomain": "wire--modules--process--processpageclone-module",
+    "translations": {
+        "5fb63579fc981698f97d55bfecb213ea": {
+            "text": "Kopiatu"
+        },
+        "779e23d04b68b9515ffc345454994895": {
+            "text": "Kopiatu orrialdea"
+        },
+        "0ac579c02e8d96b65a4bff917771b245": {
+            "text": "Ezin izan da orrialdea kargatu"
+        },
+        "3311bb66a5349309e01c99050e744f0b": {
+            "text": "%s-ren kopia bat egingo du"
+        },
+        "59eeb47edc78526e0e13dc0dfa8f6b07": {
+            "text": "Orrialde berriaren izenburua"
+        },
+        "415d40999f28fef452f65616dabfc7a0": {
+            "text": "Egin orrialde berria argitaratu gabea?"
+        },
+        "2627956e008c08b8affd8608d7980ff4": {
+            "text": "Markatuta badago, klonatutako orrialdea argitaratu gabeko egoeran egongo da, eta beraz ezin izango da gunean ikusi oraindik."
+        },
+        "5061c76f17ce15eb2a6092a51cb22aa3": {
+            "text": "Umeak ere kopiatu?"
+        },
+        "a6c4c88eb6c7d256bf2e4aa56df4430f": {
+            "text": "Markatuz gero, ume guztiak, bilobak, etab. ere klonatuko dira orrialde honekin."
+        },
+        "06170efdb0d3840cd32dea984d32067a": {
+            "text": "Kontuz: honen azpian orrialde-egitura oso handia badago, prozesua motela edo ezinezkoa izan daiteke."
+        },
+        "6a26ee7a6d1234006bf3806ee697f7d0": {
+            "text": "Ezin izan da %s orrialdea klonatu"
+        },
+        "7e263f9f6a65e1126c6a599ea015a27c": {
+            "text": "\"%1$s\" orrialdea \"%2$s\"-ra klonatu da"
+        },
+        "366637b8eb1e99b85f6d6535e326a491": {
+            "text": "Orrialdea klonatuta"
+        },
+        "fae7550bf964aa09e51752b154a6cb23": {
+            "text": "Orrialdeak administrazioan klonatzeko\/kopiatzeko\/bikoizteko gaitasuna ematen du. \"Kopiatu\" aukera gehitzen die orrialde guztiei PageList zerrendan."
+        },
+        "0a198ede7ab46185f2e9fb2a3628419b": {
+            "text": "(kopia)"
+        },
+        "884ba0e5457b084e152567fd52b66f6c": {
+            "text": "(%d kopia)"
+        },
+        "04ded6e943c2cb8fab9a9b7075462f7c": {
+            "text": "Hona klonatua: %s"
+        },
+        "d52cff2047c2d3bd15b08ec62c34eb7d": {
+            "text": "Ezin izan da orrialdea klonatu"
+        }
+    }
+}

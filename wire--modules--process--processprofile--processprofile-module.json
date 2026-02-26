@@ -1,0 +1,27 @@
+{
+    "file": "wire\/modules\/Process\/ProcessProfile\/ProcessProfile.module",
+    "textdomain": "wire--modules--process--processprofile--processprofile-module",
+    "translations": {
+        "9fbf3617c6172a75648e9ac0a864bb56": {
+            "text": "Zure kontua:"
+        },
+        "f9e0ddbbff17d789d7844835e71e789f": {
+            "text": "Profila ez da gorde"
+        },
+        "d57a97a659253e107095a0ad40576d9f": {
+            "text": "\"%s\" helbide elektronikoa jada badu beste erabiltzaile batek"
+        },
+        "f29de224c874ad891ea1c3627aa468be": {
+            "text": "Profila gordeta"
+        },
+        "90b1f6651953fcf8b43ddc0da6760aaf": {
+            "text": "Erabiltzaile profila"
+        },
+        "1a59a80bd045dd8cb5a37b841028cc00": {
+            "text": "Erabiltzaileari bere pasahitza, helbide elektronikoa eta definitutako beste ezarpen batzuk aldatzea ahalbidetzen dio."
+        },
+        "85337e04345622f27e1230c61efa9fd0": {
+            "text": "Zein eremu ikus ditzake erabiltzaileak bere profilean?"
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "file": "wire\/core\/FieldtypeMulti.php",
+    "textdomain": "wire--core--fieldtypemulti-php",
+    "translations": {
+        "e2942a04780e223b215eb8b663cf5353": {
+            "text": "guztira"
+        },
+        "0f87dcdd9cbafb48e5d9e444ba7c14a7": {
+            "text": "Ordena eta Orrikatzea"
+        },
+        "7f99274f686fafb79a69fb49fd22b087": {
+            "text": "Aukera hauek front-endari (gunea) zein back-endari (editorea) aplikatzen zaizkie."
+        },
+        "bfc4400f3a3f1f3ad8647c7391cc3f1c": {
+            "text": "(alderantzizkoa)"
+        },
+        "1785200c818e6b465cab76d18f05aa40": {
+            "text": "Ordena automatikoa"
+        },
+        "c1e2087d761e1449f626c96d45bb1c3e": {
+            "text": "Hautatu eremu bat edo gehiago ondoren ordenatzeko. Eskuz ordenatzeko, utzi ezarpen hau hutsik."
+        },
+        "53fc83e55c6d5a04fd63ffe5c4e90d1c": {
+            "text": "Orrikatze-muga / elementuak orrialdeko"
+        },
+        "cc4713abaa08f23ce8f1a1143a04ee77": {
+            "text": "Honek orrikatze bakoitzeko kargatutako / editatutako elementuen kopurua mugatzen du. \"0\" balioak mugarik ez dagoela adierazten du (lehenetsia)."
+        },
+        "0b01fc6afe7ee324751846ccf0dfc735": {
+            "text": "Orrikatzea gomendatzen da ehunka edo milaka artikulurekin (edo gehiagorekin) lan egingo baduzu."
+        },
+        "ab7c5fc204d8e160a7b731a0799bf450": {
+            "text": "Ezarpen honek ez du eraginik izango \"Ordena automatikoa\" hautatzen ez bada."
+        }
+    }
+}

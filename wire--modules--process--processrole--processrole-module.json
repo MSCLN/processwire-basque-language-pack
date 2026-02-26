@@ -1,0 +1,60 @@
+{
+    "file": "wire\/modules\/Process\/ProcessRole\/ProcessRole.module",
+    "textdomain": "wire--modules--process--processrole--processrole-module",
+    "translations": {
+        "d08ccf52b4cdd08e41cfb99ec42e0b29": {
+            "text": "Baimenak"
+        },
+        "9bfb6e6af6e6793bfa9387e728187c87": {
+            "text": "(beharrezkoa)"
+        },
+        "e5e77ccf470959bc6be60127730908b5": {
+            "text": "Erabiltzaile rolak eta haiei lotutako baimenak kudeatu"
+        },
+        "e0c8b59640bc35bac606431203d2d9b0": {
+            "text": "Baimen horien deskribapen zehatzak lortzeko, ikusi baimenen erreferentzia."
+        },
+        "cea791d6258d032e4742a9a99f1ecf11": {
+            "text": "Kontuan izan orrialdeak editatzeko baimenak hemen ez duela berez orrialderik editatzeko sarbiderik ematen. Horren ordez, rol honentzat edizio-sarbidea txantiloiaren baimen-ezarpenetan konfiguratzeko aukera ematen du. Orrialdeak editatzeko baimena da, baita ere, erabiltzaileei administrazioan orrialdeak ikustea ahalbidetzen diena. Baimen hau administrazio-erabiltzaile guztientzat gomendatzen da."
+        },
+        "d923671ad010412a573db8ccdbddc911": {
+            "text": "Baimena txantiloiaren sarbide-ezarpenetan erabiltzaile-rolei gehitu edo kendu dakiekeela adierazten du. Baimena hemen markatzeak txantiloi editagarri guztierako gaitzen du. Erabiltzaile-rol batek baimen hau txantiloi espezifiko batzuk erabiltzen dituzten orrialdeetarako bakarrik izatea nahi baduzu, aukera hau hemen markatu gabe utzi behar duzu eta txantiloiaren \"Sarbidea\" fitxan hautatu."
+        },
+        "64a4d3473343a325080c311b47099be6": {
+            "text": "Orrialdeen baimenak eta orrialdeak sortzeko baimenak txantiloiaren sarbide-konfiguraziotik bakarrik gehitu daitezke eta hemen informazio gisa bakarrik erakusten dira."
+        },
+        "efc30c4ed12a9e95e4fad5ae9be115fb": {
+            "text": "Baimena gehitzen duen txantiloi bat adierazten du. Egin klik txantiloi horren sarbide-konfigurazioa leiho batean irekitzeko. Txantiloiaren izenak %s badu, baimena txantiloian gehitzen dela adierazten du, baina zure hautapenagatik hemen baliogabetu egiten dela."
+        },
+        "dce4a957c0c6225be564be146d71b245": {
+            "text": "Aurrekoaren berdina, baimena txantiloi horren bidez kentzen ari dela izan ezik (gehitu beharrean)."
+        },
+        "dc3abfaff3190368a09f01d6589eeeea": {
+            "text": "Gehitu umeak txantiloia duten orrialdeetara"
+        },
+        "9c281188158fc34cf5afc9d2820a761c": {
+            "text": "Sortu orrialdeak txantiloia erabiliz"
+        },
+        "faa5826bce6656df7f63cbeb5b2a85fe": {
+            "text": "Baimen hau txantiloiaren sarbide-ezarpenen bidez bakarrik esleitu daiteke."
+        },
+        "3cac60e98937c01a72ef6e6cfe66f90f": {
+            "text": "Baimen hau rol guztientzat beharrezkoa da."
+        },
+        "1def073965e264ae40ae1d9877290fd3": {
+            "text": "txantiloi editagarri guztiei aplikatzen zaie"
+        },
+        "26c77f67debae46ee5b0a12626817076": {
+            "text": "%1$s %2$s txantiloiak gehitua, egin klik editatzeko"
+        },
+        "37ef521112472af77d381e834922a7af": {
+            "text": "%1$s %2$s txantiloiak kendua, egin klik editatzeko"
+        },
+        "1754bfdd544e98486c2ed46753ca8edd": {
+            "text": "Lauki hau markatzean, baimena txantiloi editagarri guztierako gehitzen da, baina baimen hau jada bat edo gehiagok bereizita aplikatua dute. Gauzak txukun mantentzeko, baimena txantiloi horietatik kentzea gomendatzen dizugu guztiontzat gaitu aurretik. Ziur zaude orain gaitu nahi duzula?"
+        },
+        "95c58584c58685c05c1a7cc706416455": {
+            "text": "Gaur egun ez zaio inolako txantiloiri aplikatzen"
+        }
+    }
+}

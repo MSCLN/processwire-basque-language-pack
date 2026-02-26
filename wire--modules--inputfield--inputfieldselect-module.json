@@ -1,0 +1,39 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldSelect.module",
+    "textdomain": "wire--modules--inputfield--inputfieldselect-module",
+    "translations": {
+        "6b66a61fa66288a9a7ad6474d2e686ec": {
+            "text": "Balio lehenetsia"
+        },
+        "c37baf4e64db68f6887058399a37ad60": {
+            "text": "Balio lehenetsiak aurrez hautatuta izateko, sartu aukeren balioak (bat lerroko) jarraian. Orrialde-hautapenetarako, orrialdeen ID zenbakiak izango lirateke."
+        },
+        "d48cd2cb0f5c1d209800b28e019eb574": {
+            "text": "Balio lehenetsien aukera hau eskuragarri dago goiko \"beharrezkoa\" laukia markatu duzulako."
+        },
+        "dae8ace18bdcbcc6ae5aece263e14fe8": {
+            "text": "Aukerak"
+        },
+        "3a4accfa68ff7300f67ad7d89e07770e": {
+            "text": "Sartu hautagarri diren aukerak, bat lerroko."
+        },
+        "6cdf2b7c6a202509ddad22ed4e6d1c3d": {
+            "text": "Zerrendaren hasieran aukera huts bat jartzeko, sartu berdintza ikurra \"=\" lehen aukera gisa."
+        },
+        "378f6008c3dc6eb2be984683df372592": {
+            "text": "Aukera bat hautatuta egoteko, jarri plus ikurra aurretik. Adibidea: + Nire aukera"
+        },
+        "75d2fefda1196dd14f506b0273ebed38": {
+            "text": "Balio bat eta etiketa bat bereizita gordetzeko, bereizi berdintza ikur batekin. Adibidea: balioa=Nire Aukera"
+        },
+        "663f303f44a9a25504e3c434fc37b34d": {
+            "text": "Aukera-talde bat (optgroup) sortzeko, koskatu taldeko aukerak 3 zuriune edo gehiagorekin."
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Hautatu"
+        },
+        "eed6fbc4de3755e7189b1461a4844bea": {
+            "text": "Balio bakar bat hautatzea goitibeherako menu batetik"
+        }
+    }
+}

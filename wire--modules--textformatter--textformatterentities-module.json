@@ -1,0 +1,12 @@
+{
+    "file": "wire\/modules\/Textformatter\/TextformatterEntities.module",
+    "textdomain": "wire--modules--textformatter--textformatterentities-module",
+    "translations": {
+        "895d280780a54e8c5561dea1f6a4b34d": {
+            "text": "HTML entitate kodetzailea (htmlspecialchars)"
+        },
+        "9bb1720cc990c910fd69b4b3690cfbce": {
+            "text": "Entitateak komertzio-zeinuak, komatxoak (bakunak eta bikoitzak) eta handiago\/txikiago zeinuak kodetzen ditu htmlspecialchars (str, ENT_QUOTES) erabiliz. Hau testu edo textarea eremu guztietan erabiltzea gomendatzen da, testu aberasgarriko editore bat (WYSIWYG) edo Markdown bezalako markatze-lengoaia bat erabiltzen dutenetan izan ezik."
+        }
+    }
+}

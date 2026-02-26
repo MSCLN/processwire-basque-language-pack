@@ -1,0 +1,30 @@
+{
+    "file": "wire\/modules\/Session\/SessionLoginThrottle\/SessionLoginThrottle.module",
+    "textdomain": "wire--modules--session--sessionloginthrottle--sessionloginthrottle-module",
+    "translations": {
+        "87f1eff9c1a8afd8f0ecee1583f88ab2": {
+            "text": "Mesedez, itxaron gutxienez %d segundo beste saiakera bat egin aurretik."
+        },
+        "2a5391490b60fb767804efa36b94d79c": {
+            "text": "IP helbidearen arabera moteldu?"
+        },
+        "8d6451e8c8b2f9d07c6a9701e270025a": {
+            "text": "Lehenespenez, motelgailua erabiltzaile-izenaren arabera bakarrik egingo da. Lauki hau markatuz gero, IP helbidearen bidez ere egingo da. Aukera hau aktibatzea gomendatzen dugu erabiltzaileak IP helbide partekatu batetik ez badatoz."
+        },
+        "55c8511d5d205cbddcbc743e49a39100": {
+            "text": "Saioa hasteko saiakera huts baten ondoren erabiltzaileak itxaron beharreko segundo kopurua"
+        },
+        "0b9bd74be740fa049b1519ae3d14eff0": {
+            "text": "Zenbaki hau saiakera huts kopuruarekin biderkatzen da, beraz, saiakera huts bakoitzak itxarote-denbora esponentzialki handitzen du. Ondorioz, kontuz ibili balio hau gehiegi igotzean."
+        },
+        "9e72aded18bb6821af87ef367e7e002e": {
+            "text": "Erabiltzaileak beste saio-saiakera bat egin aurretik itxaron beharko lukeen segundo kopuru maximoa"
+        },
+        "00b826f39c964075351bbc489037d008": {
+            "text": "Itxarote-denbora saiakera bakoitzeko esponentzialki handitzen denez, honek itxarote-denborari muga bat (gehienezkoa) jartzen dio. Balio hau nahiko altu uztea gomendatzen da."
+        },
+        "ed6ad8c8924b2e836590cad9cc6c9328": {
+            "text": "60 = minutu 1, 300 = 5 minutu, 600 = 10 minutu, 3600 = ordu 1, 86400 = egun 1"
+        }
+    }
+}

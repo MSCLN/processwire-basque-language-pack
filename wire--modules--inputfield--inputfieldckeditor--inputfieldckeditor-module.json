@@ -1,0 +1,213 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldCKEditor\/InputfieldCKEditor.module",
+    "textdomain": "wire--modules--inputfield--inputfieldckeditor--inputfieldckeditor-module",
+    "translations": {
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Utzi"
+        },
+        "259738ca35a086ce9d269623e5ab5d37": {
+            "text": "Txertatu esteka"
+        },
+        "446a6000511ab6fb0711400379a62a04": {
+            "text": "Hautatu irudia"
+        },
+        "03274f27f51f0c39e06e0e6cd07e01a9": {
+            "text": "Editatu irudia"
+        },
+        "586dfebdb944d7af7c4720be84d7fa50": {
+            "text": "Gorde irudia"
+        },
+        "a2a62a977b1825230f76d3ba2a6bf3df": {
+            "text": "CKEditor-en lineako moduak MarkupHTMLPurifier modulua behar du. Modu normala erabiltzen."
+        },
+        "93cba07454f06a4a960172bbd6e2a435": {
+            "text": "Bai"
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Adibidea:"
+        },
+        "2ae61d29b7247ef3679ced4aa729fb27": {
+            "text": "CKEditor konfigurazioa"
+        },
+        "29c6f6d4517d673b2003e604b4efb687": {
+            "text": "CKEditor tresna-barra"
+        },
+        "9022c2878a60d1f4ebc0f9f83a09975f": {
+            "text": "Bereizi tresna-barrako elementu bakoitza koma batekin. Taldekatu elementuak lerro berean jarriz eta erabili gidoi bat \"-\" talde baten barruan bereizle bat agertzea nahi duzun lekuan. Tresna-barrako errenkada bat baino gehiago nahi baduzu, bereizi errenkada bakoitza lerro zuri batekin."
+        },
+        "dfabf65177db13369e6f60e33d626a25": {
+            "text": "Editore-modua"
+        },
+        "0e0da14bdea5e80af97115d05779bdc4": {
+            "text": "Editore arrunta"
+        },
+        "f4bbbce516de30f80d2025ca9cc9a595": {
+            "text": "Lineako modua gaitzen denean, editorea ez da kargatuko testuan klik egin arte. Hau azkarragoa eta eraginkorragoa da orrialdean CKEditor eremu asko daudenean. Hala ere, baliteke modu normalak adina funtzio edo pertsonalizazio ez onartzea."
+        },
+        "1c4caab2cc11e882c71d23c8365e23f5": {
+            "text": "* Lineako moduak HTML Purifikatzailea modulua instalatuta egotea behar du (MarkupHTMLPurifier)."
+        },
+        "5131613c3ef9d562a3e0e095e0f1fba8": {
+            "text": "* Beharrezko HTML Purifikatzailea modulua instalatuta dago."
+        },
+        "86c0b99d54c2b5c2bbcdc74844dbb5cf": {
+            "text": "ABISUA: ez dago instalatuta une honetan. Instalatu egin behar duzu Lineako modua aktibatu aurretik."
+        },
+        "b71ae00b212e1c450146b7263bb791bb": {
+            "text": "ACF erabili?"
+        },
+        "60f803fa7569e56d3f76d2f622e4130b": {
+            "text": "Hala bada, CKEditor-en eduki-iragazki aurreratua (ACF) aktibo egongo da. Iragazki honek automatikoki ezabatzen ditu zure HTMLko ezagutzen ez diren markatzeak edo atributuak. Gomendatua."
+        },
+        "086f4ea637a29573ed5e10e106040ab5": {
+            "text": "HTML Purifikatzailea erabili?"
+        },
+        "cab4c54f1577378e89ca8dc055075ae4": {
+            "text": "Hala bada, bidalitako edukia [HTML Purifikatzailea]-tik (http:\/\/htmlpurifier.org\/) pasatzen da garbitzeko. Hau ezinbesteko baldintza da CKEditor lineako moduan edo fidagarriak ez diren erabiltzaileentzat erabiltzen denean. Edonola ere gomendatua."
+        },
+        "4a4b882ebec0013773373d7983935b1c": {
+            "text": "Markatze-aldagaiak edertu"
+        },
+        "dbb9e7f934e4def553f1d3065635377e": {
+            "text": "Bihurtu div etiketak paragrafo-etiketa"
+        },
+        "ed97424627acfa23d899d27908115be3": {
+            "text": "Kendu paragrafo-etiketa hutsak"
+        },
+        "ed654cac16ad0b016c80b1e0e04a86fa": {
+            "text": "Ezabatu zuriune zatiezinak (nbsp)"
+        },
+        "e3e03267810478ccd824a13309388549": {
+            "text": "Garbitzeko aukera gehigarriak dira (ACF eta HTML Purifikatzailetik haratago), egoera askotan erabilgarriak iruditu zaizkigunak. Orrialdea gordetzean aplikatzen dira. Guztiak egiaztatzea gomendatzen da, horietakoren bat markatzean uzteko beharra ez baduzu behintzat."
+        },
+        "187cc7fdfc18d7eee937fb34cd6641dc": {
+            "text": "Etiketen formatua"
+        },
+        "eb58d10bb9587ab21ba79859997ea7f9": {
+            "text": "\"Formatua\" goitibeherako zerrendan agertzen diren etiketa hautagarrien zerrenda, puntu eta komaz bereizita."
+        },
+        "73dd33fa6157ee6008e269d67a2843e3": {
+            "text": "Formatuko etiketa lehenetsiak hauek dira:"
+        },
+        "c6fd363ed202c7dd44b9a3d1b6065adc": {
+            "text": "Baimendutako eduki gehigarria"
+        },
+        "988677b6c211741551df50fd57a5d3f4": {
+            "text": "CKEditor-en [extraAllowedContent] (http:\/\/docs.ckeditor.com\/#!\/api\/CKEDITOR.config-cfg-extraAllowedContent) aukerak baimentzen dituen eduki-arauak. \"ACF erabili\" laukitxoa markatuta badago bakarrik aplikatzen da."
+        },
+        "69262424661d8b544ebcba617e5772c6": {
+            "text": "Hainbat arau sartu ditzakezu, bakoitza bere lerroan jarriz."
+        },
+        "378f7539f13b958d62e92c063772ee37": {
+            "text": "Aurreko adibideak alt, src, width eta height atributuak baimenduko lituzke img etiketentzat, betiere src atributuarekin."
+        },
+        "86981868980ec998b671432713a7b65b": {
+            "text": "Begiratu [xehetasunak] (http:\/\/docs.ckeditor.com\/#!\/guide\/dev_allowed_content_rules-section-2) CKEditor-en dokumentazioan."
+        },
+        "60eaab37de096deaa26bb3ff7b706095": {
+            "text": "Bideek ProcessWire instalazioaren erroarekiko erlatiboak izan behar dute (hau da, gunea azpidirektorio batetik exekutatzen bada, zati hori alde batera utzi)."
+        },
+        "b67b49a021c8f28a0be44e276cdcb145": {
+            "text": "Aukera honek testua eta beste elementu batzuk editorean nola agertzen diren aldatzeko aukera ematen dizu. Administrazio-ingurunean nola ikusten diren bakarrik hartzen du barne, eta ez du zerikusirik zure gunearen front-endearekin."
+        },
+        "9728a8f280cf7e8b0b89b52749f7e800": {
+            "text": "Begiratu gure [argibideak] (https:\/\/github.com\/ryancramerdesign\/ProcessWire\/blob\/dev\/wire\/modules\/Inputfield\/InputfieldCKEditor\/README.md#custom-editor-css-file) hau nola erabili jakiteko."
+        },
+        "c329380c093af757e030c47c58fc31ae": {
+            "text": "CSS fitxategi pertsonalizatua editorearentzat (modu normala)"
+        },
+        "1f2a49f98f9868b764037314b9a0a2a0": {
+            "text": "CSS fitxategi pertsonalizatua editorearentzat (lineako modua)"
+        },
+        "1100db92626b135374ca3ad30025a3d5": {
+            "text": "Editore pertsonalizatuko JS estilo-multzoa"
+        },
+        "749b7a2316f526ff2ec75692749211ad": {
+            "text": "Aukera honek zure editoreko hautapenerako estilo pertsonalizatuak zehazteko aukera ematen dizu. Beharrezkoa da aurreko tresna-barraren konfigurazioan \"Estiloak\" elementu bat izatea."
+        },
+        "63ba0561c6027fed354e6c5af252a77b": {
+            "text": "Begiratu gure [argibideak] (https:\/\/github.com\/ryancramerdesign\/ProcessWire\/blob\/dev\/wire\/modules\/Inputfield\/InputfieldCKEditor\/README.md#custom-editor-js-styles-set) funtzio hau nola erabili jakiteko."
+        },
+        "2c3077a1dd5833c9dc6f49fe48e3ab71": {
+            "text": "Erabiltzen bada, sartu bat lerro bakoitzeko: **propietatea:balioa**, edo erabili JSON kate bat."
+        },
+        "0d26e4905e21b238948dc724daade146": {
+            "text": "Konfigurazio-aukera pertsonalizatuak"
+        },
+        "0361833f130e526c7475f0bbcda324f3": {
+            "text": "Erabili pantaila honetan eskuragarri daudenetatik haratagoko CKEditor konfigurazio-balioak zehaztu nahi dituzunean."
+        },
+        "8b6ac858b8ce3c2724d267695c732325": {
+            "text": "Konfigurazio-aukera pertsonalizatuek huts egin dute JSON balioztapen-prozesuan."
+        },
+        "d662e23e83bdb75f4e25b3bb7afa2324": {
+            "text": "Nahiago baduzu, ezarpen hauek fitxategi hauetako batean ere alda ditzakezu:"
+        },
+        "4cf63a5e6c4eff831c232b0eb238b4ae": {
+            "text": "CKEditor eremu guztietarako"
+        },
+        "bb87b90b3b4cf5290402d36011056951": {
+            "text": "bakarrik CKEditor eremu honetarako"
+        },
+        "8cd140c060d298234e0079cb77ee8190": {
+            "text": "Hurrengo pluginak aurkitu dira. Markatu kargatu nahi duzun plugin bakoitzaren ondoko laukia."
+        },
+        "9252446fff7e6ba650e51955cb0dc1ad": {
+            "text": "Plugin gehiago gehitzeko, jarri itzazu **\/site\/modules\/InputfieldCKEditor\/plugins\/[izena]\/** bidean, **[izena]** pluginaren izenarekin ordeztuz."
+        },
+        "0aef2da721f0ab14676f8d6ffb9e7e8c": {
+            "text": "gomendatua"
+        },
+        "7ae98f3a4b96e522d75992c305a4ec2b": {
+            "text": "%s konfigurazioa"
+        },
+        "9048e64caaebf67509d533265f44414b": {
+            "text": "CKEditorrek kargatu behar dituen plugin gehigarrien zerrenda, komaz bereizita."
+        },
+        "7540434dd897a8f6f8118c31f2a931ab": {
+            "text": "Adibidea: pwlink, pwimage, nireplugina, besteplugina"
+        },
+        "973ed59e27ee4824370eaf8150cbeec9": {
+            "text": "Ezabatu pluginak"
+        },
+        "3b9d2511fcd0e4afc3cc8c6c61b42d23": {
+            "text": "CKEditorrek kargatu behar ez dituen ezabatutako pluginen zerrenda, komaz bereizita."
+        },
+        "b6c2682ed322b5c3625338a5849b9794": {
+            "text": "CKEditor textarea testu-editore aberatsa."
+        },
+        "ddb1f53de8a1598fb3d52552d6246b85": {
+            "text": "eu"
+        },
+        "68835c69c5818fea532f3ad00a91be00": {
+            "text": "eu"
+        },
+        "ff15d4e97d08c2ab0351169af757b0f2": {
+            "text": "Editatu esteka"
+        },
+        "c97c12dea7825a2fa7f2b23032c6aeb4": {
+            "text": "Azpititulua hemen"
+        },
+        "7038eac66e387c3b3a0834d786a88757": {
+            "text": "Txertatu irudia"
+        },
+        "0d1fae9f57cbc9a014f1c96baeef3911": {
+            "text": "Aukeratu beste bat"
+        },
+        "e8ddfb44ace2866e54880497acd251e3": {
+            "text": "Jarri muxu bat \"#\" lerroaren hasieran, alde batera uztea nahi baduzu."
+        },
+        "9f1f94725c69ad201b156e002476104c": {
+            "text": "Lineako editorea"
+        },
+        "fb946d5480a9eb75edd868079b14cfac": {
+            "text": "Kontagailua CKEditor eremu ohikoekin bateragarria da, baina ez lineako CKEditor eremuekin."
+        },
+        "08b808bc7661d755f526f70fbcc07e44": {
+            "text": "Gutxienez plugin bat gaituta egon behar da."
+        },
+        "ced89926ebd1c95b56710b6a873b1e93": {
+            "text": "\"%s\" pluginaren konfigurazioak huts egin du JSON balioztapen-prozesuan."
+        }
+    }
+}

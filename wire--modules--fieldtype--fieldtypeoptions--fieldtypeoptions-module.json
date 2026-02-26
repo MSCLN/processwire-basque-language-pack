@@ -1,0 +1,18 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeOptions\/FieldtypeOptions.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--fieldtypeoptions-module",
+    "translations": {
+        "69b3176dd209b9a908446d55ceb0cfd2": {
+            "text": "Konfiguratutako aurre-hautaketa ez da osatu, balioa ez baita beti beharrezkoa. Zuzendu eremu-konfigurazio hau."
+        },
+        "aee44a384657fe502a5b91c94fbc7713": {
+            "text": "Aukerak inportatzea ez da oraindik inplementatu. Hala ere, gune batetik bestera erraz inporta daitezke, eremua editatzeko pantailatik zuzenean kopiatuz eta itsatsiz."
+        },
+        "33568d5ff03072672cce95681df20964": {
+            "text": "Hautapen-aukerak"
+        },
+        "440494bea619acd17c0a19326d9030fd": {
+            "text": "Hautapen bakarreko eta anitzeko aukerak biltegiratzen dituen eremua."
+        }
+    }
+}

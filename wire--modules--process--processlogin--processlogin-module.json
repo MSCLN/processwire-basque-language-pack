@@ -1,0 +1,48 @@
+{
+    "file": "wire\/modules\/Process\/ProcessLogin\/ProcessLogin.module",
+    "textdomain": "wire--modules--process--processlogin--processlogin-module",
+    "translations": {
+        "5048eab3b6b17142d965cf9d43f6e460": {
+            "text": "Konektatuta zaude"
+        },
+        "a0bfb8e59e6c13fc8d990781f77694fe": {
+            "text": "Jarraitu"
+        },
+        "847549ae30061a6767a4b17c6fb4f53c": {
+            "text": "Saioa hasi duzu"
+        },
+        "48649d8c2d04aa439d10bc45eaba8f75": {
+            "text": "Saioa hasteak huts egin du"
+        },
+        "646d9e77201093e05380ead006df9975": {
+            "text": "Segurtasun oharra: %s existitzen da eta ahalik eta azkarren ezabatu behar da."
+        },
+        "f6039d44b29456b20f8f373155ae4973": {
+            "text": "Erabiltzailea"
+        },
+        "dc647eb65e6711e155375218212b3964": {
+            "text": "Pasahitza"
+        },
+        "99dea78007133396a7b8ed70578ac6ae": {
+            "text": "Sartu"
+        },
+        "d837cc5a72556c5e2abf4b9fe10ddef8": {
+            "text": "Saioa hasi"
+        },
+        "01a569ddc6cf67ddec2a683f0a5f5956": {
+            "text": "Pasahitza ahaztu duzu?"
+        },
+        "0d5dfb1efbd4144f5e7c8d80df1d09f1": {
+            "text": "Saioa itxi duzu"
+        },
+        "4c429484c06b2d2901b3a582f300af56": {
+            "text": "Kontuz, zure \/site\/config.php fitxategian zehaztutako baimenak ahulegiak dira ingurune askotarako:"
+        },
+        "748befe7a5d432caba8b6cadc4076e92": {
+            "text": "Irakurri: \"Securing file permissions\" xehetasun gehiago lortzeko"
+        },
+        "00796cc045b871fe7b2867edef6aaaf7": {
+            "text": "Ohar hau ezkutatzeko, konfiguratu $config->chmodWarn = false; zure \/site\/config.php fitxategian."
+        }
+    }
+}

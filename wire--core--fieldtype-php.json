@@ -1,0 +1,18 @@
+{
+    "file": "wire\/core\/Fieldtype.php",
+    "textdomain": "wire--core--fieldtype-php",
+    "translations": {
+        "a528ac2d2f326703f458dec14cba03e5": {
+            "text": "Autobatzea"
+        },
+        "2af316156c9ea64d6d56bfe221486efd": {
+            "text": "Markatuta badago, eremu honetako datuak orrialdearen instantzia bakoitzarekin kargatuko dira, une horretan erabiltzen den ala ez kontuan hartu gabe. Hautatzen ez bada, datuak eskariaren arabera kargatuko dira eta eremura berariaz sartzen denean soilik."
+        },
+        "4cc6684df7b4a92b1dec6fce3264fac8": {
+            "text": "Globala"
+        },
+        "ad1bc8634063998074151ecfaaf2e6a1": {
+            "text": "Markatuta badago, orrialde GUZTIEK eremu hau izatea eskatuko da. Oraindik ez duten edozein eremu-talde edo txantiloiari automatikoki gehituko zaio. Horrek ez du esan nahi eremuan balio bat behar denik, baizik eta eremu editagarria orrialde guztietan egongo dela."
+        }
+    }
+}

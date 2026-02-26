@@ -1,0 +1,66 @@
+{
+    "file": "wire\/modules\/Process\/ProcessPageList\/ProcessPageList.module",
+    "textdomain": "wire--modules--process--processpagelist--processpagelist-module",
+    "translations": {
+        "f4ec5f57bd4d31b803312d873be40da9": {
+            "text": "Aldatu"
+        },
+        "ea4788705e6873b424c65e91c2846b19": {
+            "text": "Utzi"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Hautatu"
+        },
+        "46b816f573557a53c93ac78bbcfa9493": {
+            "text": "Deshautatu"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Gehiago"
+        },
+        "d95deddfb80310ff0d1d63013611777c": {
+            "text": "Egin klik eta arrastatu mugitzeko"
+        },
+        "a7e253cd8dd95da3e20daf45519a8dc2": {
+            "text": "Zakarrontzia"
+        },
+        "157fa6b945671169a76bc677977f368d": {
+            "text": "Erakutsi beharreko orrialde-eremuaren izena"
+        },
+        "8593fb74b02478b2734e442f86507d7b": {
+            "text": "Ona bada, balio hau txantiloi bakoitzaren arabera gainidatzi dezakezu txantiloiaren \"ezarpen aurreratuetan\"."
+        },
+        "43da4fffe875f34908241df94ccb535b": {
+            "text": "Paginazioaren aurretik erakutsi beharreko orrialde kopurua"
+        },
+        "94d3f06b64640bda750ee1d7c7527fe4": {
+            "text": "Animazioaren abiadura (ms-tan)"
+        },
+        "453420e78223c3c2ff7a28bfc3a44dde": {
+            "text": "Orrialde-zuhaitzeko adar bakoitza gora edo behera mugitzeko abiadura da. Zenbaki baxuagoak azkarragoak dira baina gutxiago ikusten dira. Animaziorik ez izateko, jarri 0."
+        },
+        "5ca370c3b4f85b5c8308b75ea46984cb": {
+            "text": "Sareko errorea, mesedez saiatu beranduago"
+        },
+        "024dae797f407f0f2bd724f6301999a1": {
+            "text": "Errore ezezaguna, mesedez saiatu beranduago"
+        },
+        "bdfca484a650a86abab2578865834ac3": {
+            "text": "Orrialde-zerrendako orrialde bakoitza etiketa baten bidez identifikatzen da, normalean izenburu bat. Erabili nahi duzun eremua hemen zehaztu dezakezu. Hainbat eremu zehazteko, bereizi eremu-izen bakoitza zuriune batekin edo erabili zure formatu-katea eremu-izenak {parentesi} artean jarriz. Eremu hau objektu bat bada (beste orrialde bat bezala), zehaztu propietatea puntu batekin, adibidez {anotherpage.title}. Kontuan izan zehaztutako formatuak balio huts bat ematen badu, ProcessWire-k orrialdearen \"izena\" eremua erabiliko du."
+        },
+        "eceb8bf0921f19bb3ae6972e7902c887": {
+            "text": "Lehenetsitako balioa %d da."
+        },
+        "f0ebf50a114d563bc9bd51eb8df08f5a": {
+            "text": "Lehenetsitako balioan uzten bada, konfigurazio hau $config->pageList matrizean ere zehaztu daiteke."
+        },
+        "7f46e875eed0badd2516b23657f4f320": {
+            "text": "Erakutsi orrialde-ekintzak gainetik igarotzean (hover)?"
+        },
+        "04f8c71ea1d550c45b3c987978fe56b3": {
+            "text": "Lehenespenez, orrialde baten ekintzak klik egin ondoren agertzen dira (gutxienez administrazio-gai lehenetsian). Gainetik igarotzean ager daitezen nahi baduzu, markatu lauki hau."
+        },
+        "bcf77f341a0ec5189588bdad819c9ee7": {
+            "text": "Aukera gehiagorako, ikusi $config->pageList konfigurazioa \/wire\/config.php fitxategian. Konfigurazio horiek \/site\/config.php fitxategira kopiatu eta gainidatzi ditzakezu."
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "file": "wire\/modules\/Textformatter\/TextformatterSmartypants\/TextformatterSmartypants.module",
+    "textdomain": "wire--modules--textformatter--textformattersmartypants--textformattersmartypants-module",
+    "translations": {
+        "25311c7902557e01bc00f49ff049bcd5": {
+            "text": "Erabili UTF-8 karaktereak ordezkapenak egiteko HTML entitateen ordez?"
+        },
+        "0c5d2b49bcf5a803467880b04e70010d": {
+            "text": "SmartyPants-en jokabide lehenetsia HTML entitateak erabiliz karaktereak gehitu edo eguneratzea da."
+        },
+        "1db1fb23d15114bebcd0b4c9451753ff": {
+            "text": "Kodetze bikoitzeko arazoak ikusten badituzu, baliteke UTF-8 ordezkapenak erabiltzea nahiago izatea."
+        },
+        "34ba6fe92bd3442e28614da7804133f7": {
+            "text": "Ez (lehenetsia)"
+        },
+        "438be7072bafe2bb92897edc240e45ae": {
+            "text": "Bai (batzuk)"
+        },
+        "8265970592705983b3983796fe0bb408": {
+            "text": "Bai (denak)"
+        },
+        "3dbbad2a19b63578a38458d5c9b08980": {
+            "text": "Kontuan izan \"denak\" aukerak ondorengo karaktereak deskodetuko dituela (entitatea kodetzen denean), nahiz eta SmartyPants-ek txertatuak ez izan:"
+        }
+    }
+}

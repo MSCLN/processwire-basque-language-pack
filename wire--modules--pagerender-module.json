@@ -1,0 +1,33 @@
+{
+    "file": "wire\/modules\/PageRender.module",
+    "textdomain": "wire--modules--pagerender-module",
+    "translations": {
+        "3a160df105e3d9d54575466354bdd312": {
+            "text": "Moduluaren izenburua"
+        },
+        "d2c5ea4202c4c692852b7e10fbceabd3": {
+            "text": "Orrialdeari render metodo bat gehitzen dio eta orrialdearen irteera cachean gordetzen du."
+        },
+        "403c89515b16b3417cd2e426612b4a53": {
+            "text": "Cachea garbitu da: %d fitxategi %d orrialdetan"
+        },
+        "0c22fad509c478c3442a310a7a2b2c52": {
+            "text": "Ezabatu orrialdearen disko-cachea?"
+        },
+        "b4999a543edcfefc8c56ed6eafdcb98f": {
+            "text": "Gaur egun %d orrialde daude cachea erabiltzen hemen: %s"
+        },
+        "22a38306ce7556a0a5eeebca65cd9b58": {
+            "text": "Orrialde-cachea iraungi da gune osorako"
+        },
+        "b091c65f589c970f6084669796efb995": {
+            "text": "Cache-fitxategia ezabatua: %s"
+        },
+        "af4137a5254dfe8654d87ff05286b80e": {
+            "text": "Cache-fitxategia ezabatua:"
+        },
+        "f3fbe32b9b2f8a4b6b3eecc5084e999c": {
+            "text": "Cache-fitxategia ezabatua %s orrialderako"
+        }
+    }
+}

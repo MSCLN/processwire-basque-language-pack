@@ -1,0 +1,240 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeComments\/FieldtypeComments.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypecomments--fieldtypecomments-module",
+    "translations": {
+        "0c6e8a761530efc7ecfe773a5b5a6f7e": {
+            "text": "Bat ere ez - Iruzkinak berehala gordetzen dira"
+        },
+        "4f214f3246f03a94773427de4f2e7699": {
+            "text": "Guztiak - Iruzkin guztiak onartu behar dira"
+        },
+        "d3a76eec189143c6945282d37bd81bb5": {
+            "text": "Berriak soilik - Aurretik onartutako iruzkinik ez duten erabiltzaileen iruzkinak soilik onartu behar dira"
+        },
+        "9bf3d3d959883d38b84f1990340bff84": {
+            "text": "Berrienetik zaharrenera ordenatu?"
+        },
+        "0c9743be855a9e62ab36d4d4eb321932": {
+            "text": "Lehenetsita, iruzkinak kronologikoki ordenatuko dira (zaharrenetik berrienera). Jokabide hori alderantzikatzeko, markatu lauki hau."
+        },
+        "cba07fe99979c9f01d9c61a39aae3045": {
+            "text": "Webgunearen eremua erabili iruzkin-inprimakian?"
+        },
+        "bb28b3686215b773129c8259cf0e6525": {
+            "text": "Hautatutakoan, iruzkinak bidaltzeko inprimakiak webguneetarako eremu bat ere sartuko du."
+        },
+        "b7f00c1afdf69f32c12c300c02ac1da7": {
+            "text": "Iruzkinak idatzi ondoren birbideratu?"
+        },
+        "cea2870f162b18b9ab95c8c84da6d05a": {
+            "text": "Hautatutakoan, ProcessWirek birbideratze bat egingo du iruzkina argitaratu ondoren, bidalketa bikoitzak saihesteko. Gomendagarria."
+        },
+        "0ad4c8b2b43eb0c8cfa21dd7571401b5": {
+            "text": "E-posta bidezko jakinarazpena bidali spama dagoenean?"
+        },
+        "ec8fbd0794fa6fafb9061431f9bffa03": {
+            "text": "Gaituta dagoenean, ProcessWirek e-posta bidezko jakinarazpena bidaliko dizu, mezua spam gisa identifikatu arren."
+        },
+        "b9f5c797ebbf55adccdd8539a65a0241": {
+            "text": "Desgaituta"
+        },
+        "b70aad8c6cb77fde247be00630d7f5ef": {
+            "text": "G: Webgune guztietan eta edozein publikorentzat ikusteko egokia."
+        },
+        "8e25a98f71c3244890fa8ecf2230fe18": {
+            "text": "PG: Keinu zakarrak, janzkera probokatzailea, hitz gordinak edo indarkeria arina izan ditzake."
+        },
+        "2900074213d129e33d5d4b6e74076f29": {
+            "text": "R: Biraoak, indarkeria gogorra, biluztasuna edo droga gogorren erabilera izan ditzake."
+        },
+        "043cab853d189bb505d101c3c7ab3176": {
+            "text": "X: Irudi sexual esplizituak edo indarkeria biziki kezkagarria izan ditzake."
+        },
+        "a4949d12f429ca4af2feb4e30c1e84e4": {
+            "text": "Gravatar erabili?"
+        },
+        "c5fce56aee82d2bc007cbf213998945b": {
+            "text": "Zerbitzu honek avatar irudi bat eskaintzen du iruzkin bakoitzarekin (e-posta helbide bakoitzerako bakarra). Gaitzeko, hautatu Gravatar-en gehieneko kalifikazioa. Pelikulen kalifikazioen antzekoak dira, non G familiarrena den eta X ez."
+        },
+        "e9f6051c655ca4a6773af3f2d8458815": {
+            "text": "[Gravatar]-ek (https:\/\/en.gravatar.com\/site\/implement\/images\/) emandako kalifikazioen deskribapenak."
+        },
+        "694c233e3c1cf5b97224bd5fcbebb340": {
+            "text": "Akismet spam-iragazki zerbitzua erabili?"
+        },
+        "13df57b389c6175fd742098a67385895": {
+            "text": "Zerbitzu honek automatikoki identifikatuko du spam gehiena. Erabili aurretik, ziurtatu Akismet API gako bat sartu duzula hemen: Moduluak > Iruzkin-iragazkia: Akismet."
+        },
+        "bf31492fe5d4821b483bc7cb8cfe07a3": {
+            "text": "Spama ezabatzeko epea (egun kopurua)"
+        },
+        "72fe450a750c9f11bf0531e5395e6e75": {
+            "text": "Adierazitako egun kopurua igaro ondoren, zaborra automatikoki ezabatuko da."
+        },
+        "8413c683b4b27cc3f4dbd4c90329d8ba": {
+            "text": "Iruzkinak"
+        },
+        "a27c92ebebda4931039636893b5c716d": {
+            "text": "Erabiltzaileak orrialde bakar baterako argitaratutako iruzkinak biltzen dituen eremua"
+        },
+        "b39a035a995fc6597c8eb942210d1527": {
+            "text": "Jokabidea"
+        },
+        "c98106d2a3b2a0a14016f73894f59d10": {
+            "text": "Iruzkinen moderazioa"
+        },
+        "18800239150e923984ade45f5e961fbd": {
+            "text": "Honek zehazten du noiz agertuko den argitaratu berri den iruzkin bat zure gunean."
+        },
+        "e90234905413e689d67361b8f618b63f": {
+            "text": "Jakinarazi gabe gorde?"
+        },
+        "d2c1e7bd67d4253ff76376ed718cf94f": {
+            "text": "Hautatutakoan, orrialdearen aldaketa-ordua eta erabiltzailea ez dira eguneratuko iruzkin bat gehitzean."
+        },
+        "152cae5f743b4ea655ef70fab6684593": {
+            "text": "Jakinarazpen mota"
+        },
+        "1df95d9b624496ecb2f4158676c98825": {
+            "text": "Ez bidali jakinarazpenik"
+        },
+        "eac16a1e6e640d0fd649262cc154287d": {
+            "text": "Bidali jakinarazpenak e-posta helbide zehatz batera"
+        },
+        "56c6193a67167dcdd8befdc1cf3f7958": {
+            "text": "Bidali jakinarazpenak orrialdea sortu zuen erabiltzaileari"
+        },
+        "176686fd5ea38cce85007c58bc91861a": {
+            "text": "Bidali jakinarazpenak erabiltzaile zehatz bati"
+        },
+        "a274f4d4670213a9045ce258c6c56b80": {
+            "text": "Jakinarazpenak"
+        },
+        "e3b1a956fff16a2f9b781479bcbea925": {
+            "text": "Administratzailearen jakinarazpen e-posta"
+        },
+        "f895a3cb718c7d7cacdf08e19c72a19b": {
+            "text": "Iruzkin berri bat argitaratzean jakinarazpena jasoko duen e-posta helbidea. Bereizi e-posta helbideak komaz edo espazioz."
+        },
+        "e793b132f67e3437dae254ad00e2cc48": {
+            "text": "E-posta hau jasotzen duten erabiltzaileek argitalpenak onartzeko edo ukatzeko aukera izango dute e-postako esteketatik zuzenean."
+        },
+        "abf48974ca61ec74f073f2359c29da03": {
+            "text": "E-posta helbideez gain (edo horien ordez), honako hauetako bat edo gehiago ere erabil ditzakezu:"
+        },
+        "d0ffa91c19a6c97eac905834065a48a4": {
+            "text": "1. Sartu **usuario:kaxilda** erabiltzaile zehatz bati e-posta bat bidaltzeko, \"kaxilda\" benetako erabiltzaile-izenarekin ordezkatuz."
+        },
+        "e703c4cbaf0b1030f389f7a3f4c91f34": {
+            "text": "2. Idatzi **campo:email** orrialdeko eremu batetik e-posta erauzteko, \"email\" e-posta helbidea duen eremuaren izenarekin ordezkatuz."
+        },
+        "0cf8830f9d1aaf42ad9e178f9af4f3d0": {
+            "text": "3. Sartu **123:email** orrialde-ID batetik eta eremu-izen batetik e-posta erauzteko, \"123\" orrialde-IDarekin eta \"email\" e-posta helbidea duen eremuaren izenarekin ordezkatuz."
+        },
+        "be4676f05d7147b99e5addd2b27b6889": {
+            "text": "4. Idatzi **\/path\/to\/page:email** orrialde-bide batetik eta eremu-izen batetik e-posta erauzteko, \"\/path\/to\/page\" orrialdearen bidearekin eta \"email\" e-posta helbidea duen eremuaren izenarekin ordezkatuz."
+        },
+        "f6fdd0b4b152fc4fb6fa144eb7718873": {
+            "text": "E-posta bidezko jakinarazpenak"
+        },
+        "a5356041796dfb51e1131f9557cf7225": {
+            "text": "Jakinarazpenak bidaltzeko hautazko e-posta helbidea. Utzi hutsik zerbitzariaren e-posta lehenetsia erabiltzeko."
+        },
+        "031de71d8bede5de985c354bbd23cdc6": {
+            "text": "Baimendu iruzkingileen e-posta jakinarazpenak?"
+        },
+        "dc8c7869896eed885ca7b7cc73de8e0a": {
+            "text": "Aukera honek iruzkin bat argitaratzen duen edonori iruzkin berrien e-posta jakinarazpenak jasotzea baimentzen dio."
+        },
+        "0ad051f48ed2ca988a4b60689eb13ad5": {
+            "text": "Erabiltzaileek beren iruzkinei emandako erantzunen e-posta jakinarazpenak soilik jaso ditzakete"
+        },
+        "4795eaf7300ae848d67ca8c64cfa357f": {
+            "text": "Erabiltzaileek orrialdeko iruzkin berri guztien e-posta jakinarazpenak jaso ditzakete"
+        },
+        "e9dfd31cc505d51fc26975250750deab": {
+            "text": "Zaborra"
+        },
+        "29c2c02a361c9d7028472e5d92cd4a54": {
+            "text": "Irteera"
+        },
+        "9e6530a34353d7610fd5455767b28df4": {
+            "text": "Erantzunen sakonera"
+        },
+        "1f33bbe656fa140ce52347fb0af13a18": {
+            "text": "Zehaztu: 0 iruzkin kronologiko lau tradizionaletarako. Hari bidezko iruzkinetarako (erantzunak erantzuten den iruzkinarekin batera agertzen dira), zehaztu erantzunetarako baimendutako gehieneko sakonera (0-tik 4-ra gomendatzen da)."
+        },
+        "b3dc4b8696a26f0852afc3df1785ce24": {
+            "text": "Data\/ordu formatua (iruzkinen zerrendarako)"
+        },
+        "ea706988dcb6ea169518eb97da49df9d": {
+            "text": "Sartu iruzkinen zerrendarako erabili nahi duzun data\/ordu formatua. PHP [date] (http:\/\/php.net\/manual\/en\/function.date.php) edo [strftime] (http:\/\/php.net\/manual\/en\/function.strftime.php) formatua izan daiteke. \"relativo\" ere izan daiteke data-formatu erlatibo baterako."
+        },
+        "9fbc91b8ace5ac4afdc754d6d81d1f28": {
+            "text": "Baimendu iruzkinak bozkatzea?"
+        },
+        "3ffa920a9c00477904f187e62f9d8582": {
+            "text": "Iruzkinen bozketari esker, bisitariek iruzkinak baloratu ditzakete. Bozketa-zenbaketa iruzkin bakoitzaren ondoan agertzen da. Iruzkin bakoitzeko, IP helbide bakoitzeko eta ordu bakoitzeko bozka bakarra onartzen da."
+        },
+        "2d020e5cbf014a734c83323e430afce0": {
+            "text": "Bozketak desgaituta"
+        },
+        "e344d6ca196c888a521047effab607b3": {
+            "text": "Baimendu aldeko bozak"
+        },
+        "3404fab8f99ccde53b123699711e6b6c": {
+            "text": "Baimendu aldeko eta kontrako bozak"
+        },
+        "40e8db84e220fe9c816eb334d1b42a70": {
+            "text": "Izarrak erabili bozkatzeko?"
+        },
+        "00837cdf48d92331ec9c355847ed9ef5": {
+            "text": "Izar bidezko kalifikazioei esker, iruzkingileak iruzkintzen ari den gaia baloratu dezake, 1etik 5era bitarteko eskalan."
+        },
+        "924daa0b046449bd4fb99af3c97b5f2b": {
+            "text": "Irteerarako erabilitako izar lehenetsia aldatzeko (HTML ere onartzen da):"
+        },
+        "359310b90581d6b9baa3cdccc10607b2": {
+            "text": "Bai (Izar bidezko bozketa hautazkoa)"
+        },
+        "806e88271605e15a20e9d6d47673f42e": {
+            "text": "Bai (Izar bidezko bozketa derrigorrezkoa)"
+        },
+        "82829c5912f395b029a87c565359835c": {
+            "text": "Testu-formateatzaileak"
+        },
+        "53a682f62e65f496a659d3a12c754f75": {
+            "text": "Hautaz, aukeratu iruzkinaren testuari aplikatuko zaizkion testu-formateatzaile bat edo gehiago, hautatutako ordenean. Bat ere hautatzen ez badu, testua entitate bidez kodetuko da, lerro berriak <br> etiketa bihurtuko dira eta <p> etiketa baten barruan argitaratuko dira."
+        },
+        "81958f1863ae9ebb74b7a23cbf0dbd78": {
+            "text": "Abisua: hautatu soilik erabiltzaile anonimoekin seguruak direla dakizun testu-formateatzaileak, hala nola Entity Encoder (nukleoa) edo Textile Restricted (hirugarrenenak). Ziur ez bazaude, ez hautatu ezer hemen, erabaki okerra hartzea segurtasun-arazoa izan baitaiteke."
+        },
+        "b672f52ade975e864ae6b58722c03689": {
+            "text": "Inplementazioa"
+        },
+        "309ccca9b8ae5408ee15a28c2bd2c9c2": {
+            "text": "Atal honek zure guneko front-endean iruzkinak erakusten lagunduko dizu. Hemen dagoen guztia hautazkoa da."
+        },
+        "c0cf19f012781de14679b0d857fe4cbd": {
+            "text": "Irteerarako cachea erabiltzen bada, konfiguratu cachea ez ikusiarena egiteko \"comment_success\" GET aldagaia dagoenean."
+        },
+        "e2ee73419f58949b9fdfb97f23a8a6ac": {
+            "text": "Iruzkinak erakusteko PHP kodea"
+        },
+        "2b961475041b8a085eae4ed1a597f76a": {
+            "text": "Iruzkinak erakusteko CSS kodea front-endean"
+        },
+        "4a08db526853d7aa35400a97c968e60d": {
+            "text": "Iruzkinak erakusteko JS kodea front-endean"
+        },
+        "cf5bd74bd24d341a63cdcf36fba20dbb": {
+            "text": "Dagoeneko iruzkin honen alde bozkatu duzu"
+        },
+        "511c09f7e853bcc074d29ba36a8da7f7": {
+            "text": "Errorea bozka erregistratzean"
+        },
+        "1f2f44c370f66e4d06d25042e93e39c1": {
+            "text": "Desgaituta"
+        }
+    }
+}

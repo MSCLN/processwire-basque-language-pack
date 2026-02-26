@@ -1,0 +1,21 @@
+{
+    "file": "wire\/core\/admin.php",
+    "textdomain": "wire--core--admin-php",
+    "translations": {
+        "657e7a4fc0a8b4f44a06c216edf02d64": {
+            "text": "Ezezagun den HTTP ostalaria:"
+        },
+        "b6823820033b6cf18c3aa27d252861e0": {
+            "text": "Eguneratu $config->httpHosts konfigurazioa \/site\/config.php fitxategian"
+        },
+        "d959bbe25cc020e2db5276cb42927c7c": {
+            "text": "irakurri gehiago"
+        },
+        "af1595f0c5186db6cc35577429366e6d": {
+            "text": "Orrialde honek ez du prozesurik esleituta."
+        },
+        "905d286d5f512b563448eedeb744206d": {
+            "text": "Prozesuak ez du edukirik itzuli."
+        }
+    }
+}

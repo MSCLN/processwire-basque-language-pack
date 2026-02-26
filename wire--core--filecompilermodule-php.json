@@ -1,0 +1,12 @@
+{
+    "file": "wire\/core\/FileCompilerModule.php",
+    "textdomain": "wire--core--filecompilermodule-php",
+    "translations": {
+        "e774dc32721ed4babc1996a83868058f": {
+            "text": "Exekuzio-ordena"
+        },
+        "26ca6e7fb5ade62330c73e93dc083cab": {
+            "text": "Ordenatu modulu hau FileCompiler-eko beste modulu batzuekin alderatuta exekutatzeko. Zenbaki baxuenak exekutatzen dira lehenik."
+        }
+    }
+}

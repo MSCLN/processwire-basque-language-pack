@@ -1,0 +1,120 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldImage\/InputfieldImage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldimage--inputfieldimage-module",
+    "translations": {
+        "126b21ce46c39d12c24058791a236777": {
+            "text": "Irudi baliogabea"
+        },
+        "41cfe40655c4b51507eff9d22bd777f2": {
+            "text": "Irudi %s-(e)k ez ditu betetzen gutxieneko tamaina-baldintzak"
+        },
+        "7e4cc6c00140cefcecd178df1836fbba": {
+            "text": "Irudiaren tamaina aldatu egin da onartutako gehieneko neurrietara egokitzeko"
+        },
+        "7f0785e56befa113ce8fca2316a12a2e": {
+            "text": "Irudiaren gehieneko neurriak"
+        },
+        "ef375d406da59811c42dc0f5a245dca3": {
+            "text": "Hautaz, sartu kargatutako irudien gehieneko zabalera eta\/edo altuera. Zehazten bada, irudien tamaina aldatu egingo da kargatzean, gehieneko zabalera edo altuera gainditzen dutenean. Tamaina-aldaketa kargatzean egiten denez, ez die eragingo sisteman dauden irudiei, ezta APIaren bidez gehitutako irudiei ere."
+        },
+        "1a2b9bdaad8fc3ebd6b83463a0def69e": {
+            "text": "Sartu balioa pixel-kopurutan edo utzi hutsik mugarik ez izateko."
+        },
+        "e69ccb31941d2fd7923c6b0c01957db3": {
+            "text": "Kargatutako irudien gehieneko zabalera"
+        },
+        "c58e466902d0ff945d0677114e41682b": {
+            "text": "Kargatutako irudien gehieneko altuera"
+        },
+        "6760d392e57247a882e160cdb8b3680c": {
+            "text": "Irudiaren gutxieneko neurriak"
+        },
+        "a195023920e6ece61b6211755c9af27f": {
+            "text": "Hautaz, sartu kargatutako irudien gutxieneko zabalera eta\/edo altuera. Zehazten bada, gutxieneko horiek betetzen ez dituzten irudiak baztertu egingo dira."
+        },
+        "d704e5da0e9e4ca2aa3e04201575f44c": {
+            "text": "Kargatutako irudien gutxieneko zabalera"
+        },
+        "b477617de997199bdd26761085aea486": {
+            "text": "Kargatutako irudien gutxieneko altuera"
+        },
+        "fff0d600f8a0b5e19e88bfb821dd1157": {
+            "text": "Irudiak"
+        },
+        "8a29508fcba587b8af0cfb36c544ee0d": {
+            "text": "Irudi-fitxategi bat edo gehiago (ordenagarria)"
+        },
+        "d388632d05e8826abe4b95de0b110529": {
+            "text": "Moztu"
+        },
+        "a4374740662193b987e63eb5b727c994": {
+            "text": "Aldaerak"
+        },
+        "f4843c1c797abf1a256c8802b6cd9f51": {
+            "text": "Neurriak"
+        },
+        "b18c29b8470190a02813415a04a2191f": {
+            "text": "Fitxategiaren tamaina"
+        },
+        "7dce122004969d56ae2e0245cb754d35": {
+            "text": "Editatu"
+        },
+        "f6462f94fa453f425245109b06f64d22": {
+            "text": "arrastatu eta jaregin irudi berriak goian"
+        },
+        "f4795ac01103c68bc75e637665b7bd12": {
+            "text": "Baliteke irudi-eremu honek gorde gabeko aldaketak izatea eta ekintza honen ondoren galtzea. Gorde moztu aurreko edo egin klik bikoitza botoian."
+        },
+        "d6a369d29506d3151a76c33791fc80b6": {
+            "text": "askatu irudi bat ordezteko"
+        },
+        "f0823f4faa69306cc75fd14c8e5e38e3": {
+            "text": "koadro txikiak birsortu egingo dira gordetzean"
+        },
+        "f0b3dbf5ce5950ff0ecc7dbea5f8a874": {
+            "text": "Goian kalitate handiko\/baxuko koadro txikien aurrebista-irudiak daude; markatu lauki hau horiek birsortzeko."
+        },
+        "5e244fccb2d4cda18bebf756dacce94c": {
+            "text": "Irudi %s-(e)k gehieneko tamaina gainditzen du"
+        },
+        "96733a97d96b04ddd6e06cdf3147df1e": {
+            "text": "Ezin da editatu"
+        },
+        "34ad9feb46d0ae8a8ab105230c7e5e1a": {
+            "text": "Sareta-modua irudi lehenetsian"
+        },
+        "c53c009277b900e7292c4b49f07ddaec": {
+            "text": "Administrazioan, irudien zerrenda modu honetan agertuko da lehenetsita. Erabiltzaileak edozein unetan alda dezake eremuaren goiko eskuineko izkinako ikonoetan klik eginez."
+        },
+        "e6c7b90087278c53b5361182358a2d92": {
+            "text": "Irudi-eremu hau berriki erabili baduzu, cookie-ak ezabatu beharko dituzu konfigurazio honetan aldaketarik ikusi aurretik."
+        },
+        "a188c29fb8020eee47113073e366f78e": {
+            "text": "Irudien sareta karratua"
+        },
+        "06d5ddb736061086ad90f364eca1c56d": {
+            "text": "Irudien sareta proportzionala"
+        },
+        "fa996d5ac4351e7e603f3ab1b9f77afe": {
+            "text": "Zerrenda bertikala"
+        },
+        "dffe78c5f55b8a4187b91c40a03cf904": {
+            "text": "Baztertu gehieneko neurriak gainditzen dituzten irudiak?"
+        },
+        "e0af28e6bea01f8a983ebd94ec3b7468": {
+            "text": "Hautatutakoan, gehieneko zabalera\/altuera gainditzen duten irudiak baztertu egingo dira, tamaina aldatu beharrean."
+        },
+        "a39e1de5e7b995d90322ab7d047428bc": {
+            "text": "Trukatu gutxieneko\/gehieneko neurriak erretratu-irudietarako?"
+        },
+        "7f3d934927a1c106f5191c01b36c7766": {
+            "text": "Hautatutakoan, gutxieneko eta gehieneko zabalera\/altuera neurriak trukatu egingo dira erretratu-irudietarako, aspektu-erlazio desberdinera egokitzeko."
+        },
+        "36400352f439e8894099e79dc33fada1": {
+            "text": "Birsortu koadro txiki guztiak"
+        },
+        "382b0f5185773fa0f67a8ed8056c7759": {
+            "text": "E\/B"
+        }
+    }
+}

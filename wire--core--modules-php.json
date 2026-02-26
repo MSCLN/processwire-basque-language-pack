@@ -1,0 +1,84 @@
+{
+    "file": "wire\/core\/Modules.php",
+    "textdomain": "wire--core--modules-php",
+    "translations": {
+        "0a6712f704d759c81cdc4416397e7faf": {
+            "text": "Ezin izan da modulua eraiki: %s"
+        },
+        "7f5ebaf3241ff21764054580a96a3b11": {
+            "text": "Ezin izan da modulua hasieratu: %s"
+        },
+        "dc3b5200f4c5fe1739b1bb1946ed22c1": {
+            "text": "Errorea modulua prestatzean: %s"
+        },
+        "3919fe955716c54c409b522a1003f3e0": {
+            "text": "Ez duzu baimenik modulu hau exekutatzeko"
+        },
+        "de7a358da1292f56861c726d3c860dc0": {
+            "text": "Ezin da beharrezko modulua instalatu"
+        },
+        "7ac5a75a8a79dc9b9e8d40dbed9c4124": {
+            "text": "%s moduluak hau behar du: %s"
+        },
+        "dc3fd488f03d423a04da27ce66274c1b": {
+            "text": "Abisua!"
+        },
+        "1f8ef8340fd2af55ecdf88e4a9ea3d8e": {
+            "text": "Moduluak errorea eman du instalazioan zehar"
+        },
+        "46e2d06b80d816b2916f1f27492fbabd": {
+            "text": "Ezin da modulua instalatu"
+        },
+        "8fbd3d16ca5c99185a023c9b7e6bb3e9": {
+            "text": "Baimena gehitu da: %s"
+        },
+        "e349b4d55d1eb71f3b313924149aa242": {
+            "text": "Errorea baimena gehitzean: %s"
+        },
+        "d8b74ebbc7d2d9e0bb9860f5875e6a58": {
+            "text": "Modulua automatikoki instalatu"
+        },
+        "5c4f3cc8a1cdcfa7759b4d0a199bcfa0": {
+            "text": "Modulua ez dago instalatuta"
+        },
+        "8ffefc63396ecaf77fdcafe5163f2bfe": {
+            "text": "Modulua iraunkorra da"
+        },
+        "926c4c5bf92909f4225cafbe323a1ea9": {
+            "text": "Beste modulu batzuek modulu hau behar dute; lehenago horiek ezabatu behar dira"
+        },
+        "d710b0151d568a1efa24617b78fa1f25": {
+            "text": "Modulu hau Fieldtype bat da eta une honetan eremu bat edo gehiago erabiltzen ari dira"
+        },
+        "2ccb0669e8a2f6a3117f340bb36e8d4b": {
+            "text": "Modulua automatikoki desinstalatu"
+        },
+        "37ab3f591b07274ff3b4c891af63e4d1": {
+            "text": "Baimena ezabatu da: %s"
+        },
+        "7dd5a577bde82df3631263cfd04a07bb": {
+            "text": "Errorea baimena ezabatzean: %s"
+        },
+        "141e30f2de96660020efd996cc916413": {
+            "text": "Moduluaren mendekotasun-errorea: %s moduluek %s behar du"
+        },
+        "f0116bd76230140a92cbd37cc524488e": {
+            "text": "modulu bakoitza kargatzen den hurrengo aldian aplikatuko da"
+        },
+        "3ba3666c48feabf2f2506e1f835ea92e": {
+            "text": "Eguneratze-modulua"
+        },
+        "edf71dd6396541cf37f54bf079e21006": {
+            "text": "Modulu berri %d detektatu da: %s"
+        },
+        "8d36abbc1aa8f167970999175380a355": {
+            "text": "%d modulu berri detektatu dira: %s"
+        },
+        "99cf7718c48f783d19e8c8b463a6e704": {
+            "text": "Moduluaren bertsio-aldaketa detektatu da (%d)"
+        },
+        "7cbf3b34133e54263a1242eb74a5008e": {
+            "text": "Modulu-bertsioen aldaketak detektatu dira (%d)"
+        }
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldPage\/InputfieldPage.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpage--inputfieldpage-module",
+    "translations": {
+        "4349c31cba02549f2043d69b9eb0d66e": {
+            "text": "(argitaratu gabea)"
+        },
+        "6dc3e540b29f68e1eaf558b6a2edd476": {
+            "text": "Sartu gehitu nahi dituzun elementuen izenburuak, bat lerroko. Orrialdea gordetzean sortu eta zure hautapenari gehituko zaizkio."
+        },
+        "b82b34c94588fc88ca4a6b18f5e18aef": {
+            "text": "Sartu gehitu nahi duzun elementuaren izenburua. Hautatuta geratuko da orrialdea gordetzean."
+        },
+        "e3cada644043c81e6ff21250f2e53f3a": {
+            "text": "Orrialde berriak %s(e)ra gehituko dira"
+        },
+        "49e5878c7a1901b0a9baae9e0c774150": {
+            "text": "Sortu berria"
+        },
+        "f0670991d41b78617ca7810b7ce334b9": {
+            "text": "Orrialdea sortuta: %s"
+        },
+        "29b43e0c70cb336d03f04f3f06a8789d": {
+            "text": "Errorea \"%s\" orrialdea gehitzean"
+        },
+        "81eeab9506186e2dca8faefa78d54067": {
+            "text": "Adibidea:"
+        },
+        "6f8d1b93e4aad53511c85e29ed36b3d0": {
+            "text": "(lehenetsia)"
+        },
+        "962f1366aaa6f1c636d3214e12322362": {
+            "text": "Orrialde hautagarriak"
+        },
+        "21348aafc8733099a5b3c20e4a90e7b4": {
+            "text": "Orrialde hautagarrien gurasoak"
+        },
+        "5b0591013bf2cac5ee96f90e31a5b2e9": {
+            "text": "Hautatu hautagarri diren orrialdeen gurasoa."
+        },
+        "dceea0994df5640514b906a18a43810f": {
+            "text": "Orrialde hautagarrien txantiloia(k)"
+        },
+        "9f80067ff42d8e69d0c3a24b67ef4c85": {
+            "text": "Hautatu hautagarri diren orrialdeen txantiloia. Goiko gurasoaren ordez edo horretaz gain erabil daiteke. OHARRA: Ez da bateragarria PageListSelect sarrera-eremu motekin."
+        },
+        "53158583a607fba6e71f0f18d73a910b": {
+            "text": "Orrialde hautagarriak aurkitzeko selektore pertsonalizatua"
+        },
+        "6ad160329dd81f9ecede290bffe93928": {
+            "text": "Orrialde hautagarriak ProcessWire selektore bat erabiliz bilatu nahi badituzu (goian guraso-orri bat edo txantiloi bat hautatu beharrean), sartu orrialde hautagarriak aurkitzeko selektorea. Selektore hau sententziara pasako da: $pages->find(\"zure selektorea\"). OHARRA: Gaur egun ez da bateragarria PageListSelect sarrera-eremu motekin."
+        },
+        "d04c6c77608855a3ff0fb3ee32a2cd53": {
+            "text": "Orrialde hautagarriak aurkitzeko PHP kode pertsonalizatua"
+        },
+        "e5c1791ec6a73eed5d8a7002e2799470": {
+            "text": "Hautatu orrialde hautagarri bakoitzerako etiketak sortzerakoan erabili nahi duzun orrialde-eremua."
+        },
+        "881b1a7b97bc4d70099cc59a53e8a8e5": {
+            "text": "Sarrera-eremu mota"
+        },
+        "bcf331523fb730639bde7c2e8fc4f811": {
+            "text": "Orrialde bat hautatzeko erabiltzen den eremu mota. Hautatu eremu honen \"Xehetasunak\" fitxan aukeratu duzun orrialde edo orrialde-anitzeko aukerarekin bat datorren bat."
+        },
+        "195a66e99428447940ac989366724b42": {
+            "text": "Izarrekin markatutako motak hainbat orrialde hautatzeko dira."
+        },
+        "54b79da80ed98094797b9e3ee68488a6": {
+            "text": "+ ikurrarekin markatutako motek zuhaitz baten erroa den \"guraso\" bat suposatzen dute, berehalako gurasoaren ordez."
+        },
+        "8332fcbd80839cdcc617bee49529ad1e": {
+            "text": "Baimendu eremu honetatik orrialde berriak sortzea?"
+        },
+        "20463a1675fc256b438538124524746a": {
+            "text": "Markatuta badago, orrialde berriak gehitzeko aukera ere egongo da, adierazitako baldintzak betetzen badira."
+        },
+        "7673446b991c59998763308c9f7f5d53": {
+            "text": "1. Guraso bat eta txantiloi bat hautatuta egon behar dira aurretik."
+        },
+        "65a208c6491dac4a6fb17f7a62f76658": {
+            "text": "2. Erabiltzaileak edizio-sarbidea izan behar du orrialde horiek sortzeko \/ argitaratzeko."
+        },
+        "aa2e4d260721b3a7e2776b8cb9c19fdf": {
+            "text": "3. Etiketa-eremua \"izenburua (lehenetsia)\" gisa ezarrita egon behar da."
+        },
+        "d9a5927aa49f1a766a15e692b69c1c91": {
+            "text": "Orrialde-hautapenerako eskuragarri dauden InputField moduluak"
+        },
+        "d5a1e1e864827e2bbb99d144e30359de": {
+            "text": "Hautatu orrialde-hautapenerako erabil daitezkeen InputField moduluak. Normalean, aukera bat edo gehiago hautatzeko bidea ematen duten InputField-ak izan behar dute."
+        },
+        "db62b7d9ccb858fb53481683f5d1d813": {
+            "text": "Eremu hau konfiguratu egin behar da erabili ahal izateko."
+        },
+        "5e1daea70649e788db6ead8cd50f791d": {
+            "text": "Argitaratu gabeko %1$s orrialdea ez da onartzen \"%2$s\" eremuan"
+        },
+        "1cc510dea04a978b3bb88514582eea6c": {
+            "text": "Argitaratu gabeko orrialdeak baimentzeko, editatu \"%s\" eremua eta begiratu \"Aurreratua\" fitxako ezarpena."
+        },
+        "3d9e8a4318894ce247ba920c7961d5da": {
+            "text": "Honek aurreko guraso eta txantiloi hautapenak ordezkatzen baditu ere, hautapen horiek oraindik erabiltzen dira balioztapenerako (deshautatu jokabide hori nahi ez baduzu)."
+        },
+        "d018835124b9f7887cc0d158da64328": {
+            "text": "Orrialde hautagarriak PHP kode zati bat erabiliz bilatu nahi badituzu (goian guraso-orri bat edo txantiloi bat hautatu beharrean), sartu orrialde hautagarriak aurkitzeko kodea. Sententzia honek $page eta $pages API aldagaietarako sarbidea du; $page editatzen ari den orrialdearen erreferentzia da."
+        },
+        "e8764466585c7e1a106fd67e89ce91c6": {
+            "text": "Zatiak PageArray, Orrialdea edo NULL itzuli behar du. Orrialde bat itzultzen badu, orrialde horren seme-alabak erabiliko dira orrialde hautagarri gisa. Aukera hau hautazkoa da eta, erabiltzen bada, aurreko guraso \/ txantiloi \/ selektore eremuak ordezkatzen ditu."
+        },
+        "a9e792488572b1b5316720df20682ad3": {
+            "text": "OHARRA: Ez da bateragarria PageListSelect edo Autocomplete sarrera-eremu motekin."
+        },
+        "d8f9928df4675d892629c754932fad80": {
+            "text": "Eremuaren etiketa"
+        },
+        "a0cb77306b6f4e96a00cdc5a0c128166": {
+            "text": "Hautatu \"Formatu pertsonalizatua\" hainbat eremu edo goian agertzen ez den beste eremuren bat zehaztu nahi baduzu."
+        },
+        "282acaaa24f42bb779ccb235bfc37491": {
+            "text": "Formatu pertsonalizatua (eremu anitz)..."
+        },
+        "ccfbd07eab619923148d98d09c91e15e": {
+            "text": "Orrialde-etiketaren formatu pertsonalizatua"
+        },
+        "ebebc537c9c3117a5e2304be412d83f3": {
+            "text": "Zehaztu {kortxete} artean lotutako eremu-izen bat edo gehiago, beste edozein karaktere, zuriune edo puntuazio-ikurrekin batera."
+        },
+        "ebd9ef41cdc1369f55f58b151390de31": {
+            "text": "Sarrera-mota batzuek konfigurazio-aukera gehigarriak eskaintz ditzakete. Sarrera-eremu mota bat hautatu eta aldaketak gorde ondoren, konfigurazio-aukera gehigarriak ager daitezke atal honen azpian."
+        }
+    }
+}

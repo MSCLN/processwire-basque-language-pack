@@ -1,0 +1,51 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeOptions\/SelectableOptionConfig.php",
+    "textdomain": "wire--modules--fieldtype--fieldtypeoptions--selectableoptionconfig-php",
+    "translations": {
+        "d5d394071928f1f25b0e3c0f0a336d13": {
+            "text": "Berretsi aukerak ezabatu nahi dituzula"
+        },
+        "69e27cd6eff790dbbd4b6f65275ebaf7": {
+            "text": "EZABATU:"
+        },
+        "2193a0641b7380e976778074efdfec0a": {
+            "text": "Balio bakarra"
+        },
+        "06a7c76b256c778d08e1c9548a9e679d": {
+            "text": "Hainbat balio"
+        },
+        "1465fa2b1c38fd4e8579e84e2b31a6d6": {
+            "text": "Zer erabili behar da sarrerarako?"
+        },
+        "a088b8e4d1d572f82e2661ab0862f00b": {
+            "text": "Aukeratzen duzun sarrera-motaren arabera, erabiltzaileak aukera bakarra edo hainbat aukera hautatu ahal izango ditu. Sarrera-mota batzuek (AsmSelect adibidez) erabiltzaileak ordenatu ditzaketen hautapenak ere onartzen dituzte. Sarrera-mota batzuek ezarpen gehiago ere eskaintzen dituzte *Sarrera* fitxan (gorde ondoren ikusgai)."
+        },
+        "2b19b4791a203f60ffe7369493dd7b5f": {
+            "text": "Zer dira aukera hautagarriak?"
+        },
+        "7ca00a9ac9a521d8e1d62919da2e66c6": {
+            "text": "Sartu aukera hautagarri bat lerro bakoitzeko. Gorde ondoren, ID zenbaki bat esleituko zaie zure aukera bakoitzari, eta `123=izenburua` gisa ikusiko duzu, adibidez. Begiratu [eremu hau erabiltzeko gure argibideak](%s)."
+        },
+        "ebe68b1a7edd199230885058ca3f3351": {
+            "text": "Hizkuntza anitzeko oharra: definitu aukerak hizkuntza lehenetsian eta gorde itzazu beste hizkuntzatara itzuli aurretik."
+        },
+        "0581f7830fb426e1d56efadbc1a09edb": {
+            "text": "Zer aukera nahi dituzu aurrez hautatu? (Egongo balira)"
+        },
+        "ad560982b535502d63dbf2f46ea8b3a6": {
+            "text": "Eremu honek hautatutako sarrera-motaren (%s) eta aukeren aurrebista gisa ere balio du."
+        },
+        "810906cf431b89762465d39dd3402ba7": {
+            "text": "Kontuan izan hemen egindako hautapenak ez direla aktibatuko eremu honetarako balio bat *beti* behar ez bada. Begiratu \"beharrezkoa\" aukera eremu-konfigurazioko Sarrera fitxan."
+        },
+        "a6a26b1340a7cbaf1b405484a8a74b98": {
+            "text": "Funtzio hau aktibo dago, balio bat beti beharrezkoa baita."
+        },
+        "c3524d56fb147114b84d6e9dd56110a9": {
+            "text": "Ezabatu aukera hau"
+        },
+        "c766e5be484b0e0a2104bc2fe925000c": {
+            "text": "Ezabatu aukera hauek"
+        }
+    }
+}

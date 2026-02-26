@@ -1,0 +1,111 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldDatetime\/InputfieldDatetime.module",
+    "textdomain": "wire--modules--inputfield--inputfielddatetime--inputfielddatetime-module",
+    "translations": {
+        "b69f42ea4444ae5aa888b53cf6045710": {
+            "text": "\/wire\/modules\/Jquery\/JqueryUI\/i18n\/jquery.ui.datepicker-eu.js"
+        },
+        "6f6cb72d544962fa333e2e34ce64f719": {
+            "text": "Tamaina"
+        },
+        "49e0e66405106d4f9cf741207255476f": {
+            "text": "Eremu honen zabalera (karakteretan)."
+        },
+        "566235c7913fdded5a84d4578758515f": {
+            "text": "Data-hautatzailea"
+        },
+        "7962180f3333f0ccaa9e208cccaac049": {
+            "text": "Data\/ordu hautatzailerik gabe"
+        },
+        "edcc19a354ad1b61e258b993a1ff09c4": {
+            "text": "Data\/ordu hautatzailea botoian klik egitean"
+        },
+        "aa547f01eea89a5b845b6db3870ba757": {
+            "text": "Data\/ordu hautatzailea eremuari arreta jartzean"
+        },
+        "c3119c40400e0c55178bba8a9b8e36d8": {
+            "text": "Lineako data-hautatzailea beti ikusgai (ez dago ordu-hautatzailerik)"
+        },
+        "c1a4d7df2061b105045dc92d2dff78f2": {
+            "text": "Urte-tartearen data-hautatzailea"
+        },
+        "062e5153dad257d2a6a1560033719e9b": {
+            "text": "Data-hautatzailea erabiltzen denean, uneko urtea baino 10 urte gutxiago eta 10 urte gehiago hautatzeko tartea du. Hori zabaltzeko edo murrizteko, zehaztu [uneko urtea] baino lehenagoko eta ondorengoko urte kopurua formatu honetan: \"-30: +20\", orain dela 30 urteko eta oraindik 20 urtera bitarteko tartea erakutsiko lukeena."
+        },
+        "26fe23eafa82406bc0d0cd216a734d73": {
+            "text": "Baliorik ez dagoenean lehenetsia \"-10: +10\" da, eta data-hautatzailearen urte-tartea orain dela 10 urtetik 10 urte barru bitartekoa dela erakusten du."
+        },
+        "53e628836cd60f6dbb5fe56320f776ef": {
+            "text": "Data\/ordu sarrera-formatuak"
+        },
+        "38322714c2bfe9eba81ea980714fd0a6": {
+            "text": "Data-sarreraren formatua"
+        },
+        "7656e28d6e435ffecc453794149e6a0d": {
+            "text": "Hautatu eremu honetan erabiltzailearen sarrerarako erabiliko den formatua. Zure hautapenak honen azpiko eremua beteko du, eta behar izanez gero pertsonalizatu ahal izango duzu."
+        },
+        "6adf97f83acf6453d4a6a4b1070f3754": {
+            "text": "Bat ere ez"
+        },
+        "91c0a51785efc109b0fdb5d710a2656e": {
+            "text": "Ordu-sarreraren formatua"
+        },
+        "44d9d932f51a771c8c76c2dc6ff57e1f": {
+            "text": "Hautatu sarrerarako erabiliko den hautazko ordu-formatu bat. Erabiltzen bada, egutegiak ordu-hautatzaile bat izango du."
+        },
+        "4dc865ad9218b271e212f2656a4415e4": {
+            "text": "Data-sarreraren formatu-kodea"
+        },
+        "20f706119fa58d0787ea397d413bf1e0": {
+            "text": "Hau goian hautatutako datatik eraikitzen da automatikoki, aldatzen ez baduzu behintzat."
+        },
+        "e87ce06927649f8cdfff9e27c4ac8e3d": {
+            "text": "Begiratu PHP date funtzioaren erreferentzia formatu hauek pertsonalizatzeko moduari buruzko informazio gehiago lortzeko."
+        },
+        "3668c3ec43f4b401c6de009e3abb73f9": {
+            "text": "Hautaz, hemen beste hizkuntza batzuetarako formatuak ere zehatz ditzakezu. Hutsik uzten diren hizkuntzek konfigurazio lehenetsia heredatuko dute."
+        },
+        "b3641a0b694cd7a82856611ce58d4979": {
+            "text": "Ordu-sarreraren formatu-kodea"
+        },
+        "3dd984b18a5880f9279e17ff2e53a5de": {
+            "text": "Hau goian hautatutako ordutik eraikitzen da automatikoki, aldatzen ez baduzu behintzat."
+        },
+        "be7e95b42b8aff2713adf794a2eb666b": {
+            "text": "Gaurko data lehenetsi gisa?"
+        },
+        "1feebee2f4ca4af215e8b47f37695f99": {
+            "text": "Markatuta badago, eremu honek uneko data izango du baliorik sartzen ez denean."
+        },
+        "6485c7641245873388f0170f472183c6": {
+            "text": "Leku-markako testua"
+        },
+        "70bf9b371944c2d5b1adf809a356f607": {
+            "text": "Hutsik dagoenean eremuan agertzen den hautazko leku-markako testua."
+        },
+        "a1af5f0718bfae275ce162362d0e43c5": {
+            "text": "Data eta ordua"
+        },
+        "d27357121209bd712604d8af46cd2460": {
+            "text": "Data eta ordua hautaz onartzen dituen InputField-a"
+        },
+        "7db50c3ca59f3f55260013a5e3481f47": {
+            "text": "timepicker\/i18n\/jquery-ui-timepicker-eu.js"
+        },
+        "40b99901bce42a7638315b36c0bec462": {
+            "text": "(gomendatua)"
+        },
+        "91c4223a8591eed0ecab28c3a1a880b2": {
+            "text": "Ordu-sarrera"
+        },
+        "08d3eb379def33331427b243c363eef5": {
+            "text": "Graduatzaileek (lehenetsiak) erabiltzaileari ordua graduatzaileen bidez hautatzeko aukera ematen diote. Hautatu aukerak, berriz, erabiltzaileari ordua goitibeherako zerrenda batean hautatzeko bidea ematen dio."
+        },
+        "9ad46d2d4f10955abfc9ca97565bba87": {
+            "text": "Graduatzaileak"
+        },
+        "e0626222614bdee31951d84c64e5e9ff": {
+            "text": "Hautatu"
+        }
+    }
+}

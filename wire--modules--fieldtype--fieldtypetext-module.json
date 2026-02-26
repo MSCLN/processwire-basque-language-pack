@@ -1,0 +1,15 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeText.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypetext-module",
+    "translations": {
+        "82829c5912f395b029a87c565359835c": {
+            "text": "Testu-formatuak"
+        },
+        "965a2e6ce23bd9e9ca5122fb9862be60": {
+            "text": "Eremua irteerarako prest dagoenean formatu automatikoren bat aplikatu nahi baduzu, hautatu aurreko testu-formateatzaile bat edo gehiago. Bat baino gehiago hautatzen badituzu, arrastatu aplikatu beharreko ordenera."
+        },
+        "ed0f8be4615cf14dc76c1bb2629edf41": {
+            "text": "HTML edo markatzerik ez duten formatu gabeko testu-eremuetarako, aurreko HTML entitate-kodetzailea hautatzea gomendatzen dugu."
+        }
+    }
+}

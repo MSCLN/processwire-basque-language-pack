@@ -1,0 +1,48 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypePage.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypepage-module",
+    "translations": {
+        "d1d7182c9905811b10bcd1f5bdcb9eda": {
+            "text": "APIan deserreferentziatu honela"
+        },
+        "e28f86b62065207ceeb0b5057eb98537": {
+            "text": "Zure eremuak hainbat orrialde baditu, orduan lehen aukera hautatu behar duzu (PageArray). Eremuak orrialde bakarra izan behar badu, hautatu beheko aukeretako bat, orrialde bakarrekoa (zer hautatu ziur ez bazaude, hautatu azken aukera)."
+        },
+        "7b438db8547ac1c9ab6c7ba6cb1532db": {
+            "text": "Hainbat orrialde (PageArray)"
+        },
+        "a24fcc695edbc57c60c768a732d2f30d": {
+            "text": "Orrialde bakarra (Orrialdea) edo boolear faltsua bat ere hautatzen ez denean"
+        },
+        "94a53712b9a34f922a776fc5aa68d31f": {
+            "text": "Orrialde bakarra (Orrialdea) edo orrialde hutsa (NullPage) bat ere hautatzen ez denean"
+        },
+        "7d5f7f76b51ac880e91da28dbc52df35": {
+            "text": "Baimendu argitaratu gabeko orrialdeak?"
+        },
+        "58b4f6dae2009a3d22a395a94de85360": {
+            "text": "Aktibatzen denean, argitaratu gabeko orrialdeak baimenduta daude eremuaren balioan. Argitaratu gabeko orrialdeak ez dira front-endean agertuko, edizio-sarbidea dutenek izan ezik."
+        },
+        "393e717c8215abdbe581b21180abfa2b": {
+            "text": "Ezin izan da orrialdea aurkitu"
+        },
+        "34a56e6d474c258bb9f4553aae0c7b81": {
+            "text": "Ezin izan da txantiloia aurkitu"
+        },
+        "2d6565614947b2a6daba1a06515124da": {
+            "text": "Bilatu eta garbitu orrialde umezurtzekiko erreferentziak"
+        },
+        "f7e35a334f1501cc0365458563f90cf5": {
+            "text": "ProcessWire-ren aurreko bertsioetako arazo bat garbitzen du, ezabatutako orrialdeentzat orrialde-erreferentzia umezurtzak utz zitzakeena. Orrialdeak bilatzeko eragiketetan emaitza okerrak lortzen badituzu (batez ere pageref.count erabiltzen duten hautatzaileekin), baliteke hau exekutatu nahi izatea."
+        },
+        "35a326c72a6584f3c7d70109b5cd45f1": {
+            "text": "Abisua: Seguru egoteko, zure datu-basearen babeskopia egin beharko zenuke exekutatu aurretik."
+        },
+        "081c14de091c8761b82f930fd59c8f16": {
+            "text": "Bilatzen eta garbitzen..."
+        },
+        "e93f994f01c537c4e2f7d8528c3eb5e9": {
+            "text": "Zenbakia"
+        }
+    }
+}

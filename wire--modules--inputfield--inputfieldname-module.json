@@ -1,0 +1,15 @@
+{
+    "file": "wire\/modules\/Inputfield\/Inputfieldname-module.json",
+    "textdomain": "wire--modules--inputfield--inputfieldname-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Izena"
+        },
+        "05241f55e363027bb20f4669d784c28e": {
+            "text": "Letra (a-z), zenbaki (0-9) eta azpiko marren edozein konbinazio (zuriunerik gabe)."
+        },
+        "e5e43bcb90e7ae502c28ecb1089b3aa7": {
+            "text": "ProcessWire izen-eremu gisa balioztatutako testu-sarrera"
+        }
+    }
+}

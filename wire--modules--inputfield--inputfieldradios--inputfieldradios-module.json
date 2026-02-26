@@ -1,0 +1,21 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldRadios\/InputfieldRadios.module",
+    "textdomain": "wire--modules--inputfield--inputfieldradios--inputfieldradios-module",
+    "translations": {
+        "cf8a8cf17df1b387458f33ace69f49be": {
+            "text": "Aukera-botoien zutabeak"
+        },
+        "9cf19cb880b90f114795a612ab1d660f": {
+            "text": "Aukera-botoiak zutabetan erakustea nahi baduzu (pilatuta egon beharrean), sartu erabili nahi duzun zutabe kopurua (10era arte). Botoiak bata bestearen ondoan (lerroan) ikusteko, idatzi 1."
+        },
+        "7041d69f9024a46791714e59812fa68f": {
+            "text": "Aukera-botoiak"
+        },
+        "692fd08ceebbbf5818d492fae7ebe7db": {
+            "text": "Aukera-botoiak elementu bakar bat hautatzeko"
+        },
+        "a4b7341d7cd692bd8fbd2595040ad78d": {
+            "text": "Zenbakirik zehazten ez bada, aukera-botoi bakoitza bere lerroan erakutsiko da."
+        }
+    }
+}

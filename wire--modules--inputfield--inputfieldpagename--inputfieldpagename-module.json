@@ -1,0 +1,24 @@
+{
+    "file": "wire\/modules\/Inputfield\/InputfieldPageName\/InputfieldPageName.module",
+    "textdomain": "wire--modules--inputfield--inputfieldpagename--inputfieldpagename-module",
+    "translations": {
+        "49ee3087348e8d44e1feda1917443987": {
+            "text": "Izena"
+        },
+        "152cfcb2150e04c8533d86e9d7642b11": {
+            "text": "Letra (a-z), zenbaki (0-9), gidoi edo azpiko marren edozein konbinazio (zuriunerik gabe)."
+        },
+        "f48a4577939e2ab65867848e6b439a81": {
+            "text": "Karaktereen ordezpena"
+        },
+        "9d250aded0473671ec3f113407f9809c": {
+            "text": "Sartu erabiltzaile batek orrialde-izena duen eremu batean karaktereak idazten dituenean egingo diren ordezpenak. Sartu ordezpen bat lerro bakoitzeko, key=value formatuan. Hau da, lerro berri bakoitzean, idatzi ordezkatu nahi duzun karakterea(k), ondoren berdintza ikurra \"=\" eta ordeztu nahi duzun ASCII karakterea."
+        },
+        "9bc6bf958fcb86296c17a2b2db2a00a6": {
+            "text": "Ordeztutako bakoitzaren balioak hauetako bat edo gehiago izan behar du: a-z, 0-9, gidoia, azpimarra edo puntua."
+        },
+        "5e6587062568e96fc604e79a948a7460": {
+            "text": "Karaktereen ordezpenen konfigurazioa desgaituta dago $config->pageNameCharset UTF8 delako."
+        }
+    }
+}

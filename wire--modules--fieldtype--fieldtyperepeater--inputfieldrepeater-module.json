@@ -1,0 +1,33 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeRepeater\/InputfieldRepeater.module",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--inputfieldrepeater-module",
+    "translations": {
+        "f2a6c498fb90ee345d997f888fce3b18": {
+            "text": "Ezabatu"
+        },
+        "6b46ae48421828d9973deec5fa9aa0c3": {
+            "text": "Ordenatu"
+        },
+        "03c2e7e41ffc181a4e84080b4710e81e": {
+            "text": "Berria"
+        },
+        "7264d8c26ac9671a31cd3eb3ddd4a447": {
+            "text": "Elementu hau gorde ondoren editatu ahal izango da."
+        },
+        "d3b3350cb648f345b0a21a048df0cf45": {
+            "text": "Errepikatzailea"
+        },
+        "25c63396ad92c7bbb48fa4aa21adc5e4": {
+            "text": "Beste txantiloi baten eremuak errepikatzen ditu. FieldtypeRepeater-erako sarrera eskaintzen du."
+        },
+        "de9ced9bf5e9829de4a93ad8c9d7a170": {
+            "text": "Gehitu berria"
+        },
+        "a8a50b640956ab0334e76e86c168644c": {
+            "text": "Ezabatu elementu hau"
+        },
+        "75e43298796bd7ec058b10778d58bb72": {
+            "text": "Argitaratua (bai\/ez)"
+        }
+    }
+}

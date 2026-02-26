@@ -1,0 +1,15 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeSelector.module",
+    "textdomain": "wire--modules--fieldtype--fieldtypeselector-module",
+    "translations": {
+        "edcca7404d60fa39e1e56bbb6c85c519": {
+            "text": "Selektorearen hasierako balioa"
+        },
+        "7705e5655113c7b4e5b224010ac7af38": {
+            "text": "Sartu eremu honetatik sortutako selektore ororentzat hasiera-puntu indartu gisa erabiliko den hasierako selektore-kate bat. Erabiltzailearen selektorearekin bat datozen orrialdeak hemen sartzen duzun selektorearen barruan lotuko dira."
+        },
+        "4795bb99893dc26981eb889746b21499": {
+            "text": "Adibidea: template=produktua"
+        }
+    }
+}

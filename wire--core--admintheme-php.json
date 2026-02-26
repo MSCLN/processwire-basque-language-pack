@@ -1,0 +1,18 @@
+{
+    "file": "wire\/core\/AdminTheme.php",
+    "textdomain": "wire--core--admintheme-php",
+    "translations": {
+        "244cf4a0f690a8c69a4dacf0a0c78a2e": {
+            "text": "modu aurreratua"
+        },
+        "1e7f9a369b1d2688c0a9de0ba9adeb43": {
+            "text": "Gai hau erabiltzeko, hautatu zure erabiltzaile-profiletik."
+        },
+        "e3d8856720f3539d3fd3e02238f095ef": {
+            "text": "\"admin_theme\" eremua instalatu da eta erabiltzaile-profilaren konfigurazioan gehitu da."
+        },
+        "40c0ca08425d862d797f41d0fe0ff368": {
+            "text": "\"admin_theme\" eremua sistematik ezabatu da."
+        }
+    }
+}

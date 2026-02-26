@@ -1,0 +1,120 @@
+{
+    "file": "wire\/modules\/Page\/PageFrontEdit\/PageFrontEditConfig.php",
+    "textdomain": "wire--modules--page--pagefrontedit--pagefronteditconfig-php",
+    "translations": {
+        "2e3924cdf708580effa1682a30cc024c": {
+            "text": "Front-end edizioa erabili aurretik, begiratu front-end edizioko laguntza."
+        },
+        "728f08c6a5722017ce7fb9747da7bac3": {
+            "text": "Lineako editorearen konfigurazioa"
+        },
+        "180efa8a9b1cfee25988715f7d673dbc": {
+            "text": "A aukera: front-end eremu editagarriak editatu"
+        },
+        "97f5063cc7446aefa21ae4e7fb3cc146": {
+            "text": "Testuan oinarritutako eremu hauek front-endean edita daitezke, zuzenean orrialdean, beheko laukiak markatuta."
+        },
+        "d0526ac74110f73ee2926fd2d650c4a9": {
+            "text": "**Kontuz aukera honekin:** Eremu baten balioa orrialde bateko leku bat baino gehiagotan inprimatzen ari bazara, [B, C edo D aukerak](https:\/\/processwire.com\/api\/Modules\/front-end-editing\/) erabili beharko zenituzke."
+        },
+        "78badcbc932189f3c876e9f2f55350cd": {
+            "text": "(ez gomendatua)"
+        },
+        "f16845125537677cf6b52cc53b2e1ee7": {
+            "text": "A aukera: editorearen esparrua"
+        },
+        "5fd733ebd21770ef2dff6a0382db2117": {
+            "text": "Goian markatutako eremuak erakusten direnean, non izan beharko lirateke editagarriak?"
+        },
+        "2fac3d64842df30df607c68da216acd7": {
+            "text": "Eremuak editagarriak izatea ematen ari den orrialdekoak badira bakarrik (gomendatua)"
+        },
+        "aa27ca4492b42802705a21889bb9a27e": {
+            "text": "Eremu editagarriak orrialdea kontuan hartu gabe"
+        },
+        "8b0326c326b1dddbdc4bf7b3519c02f6": {
+            "text": "Gorde\/Utzi botoiak"
+        },
+        "046d8235ad520c64afae23d7aaa4ffcc": {
+            "text": "Botoien kokapena"
+        },
+        "06b9281e396db002010bde1de57262eb": {
+            "text": "Automatikoa"
+        },
+        "a4d0d101d6a34bf80ffeee601c3ff84a": {
+            "text": "Goi-ezkerrean"
+        },
+        "d3708546a929dfcf66eaeaba794486eb": {
+            "text": "Goi-eskuinean"
+        },
+        "b67554192c50f4f6a4c1bd4797f6c3f8": {
+            "text": "Behe-ezkerrean"
+        },
+        "5968e3c37145f57587afcba727d2b120": {
+            "text": "Behe-eskuinean"
+        },
+        "61a4338583e41efc9ecde01cc622f21c": {
+            "text": "Botoi mota"
+        },
+        "de39b6da18c671eec0524a2bfc0da0c2": {
+            "text": "Auto (ikonoak eta testua mahaigainerako, ikonoak gailu taktiletarako)"
+        },
+        "fb8bc05d9bb7a27307aff0d799f995fd": {
+            "text": "Ikonoak eta testua"
+        },
+        "e01d2e7e85c1522149ddd1abead1167f": {
+            "text": "Testua bakarrik"
+        },
+        "bf1079a9cc453b4caaa03e1b4d3c41d7": {
+            "text": "Ikonoak bakarrik"
+        },
+        "d3da97e2d9aee5c8fbe03156ad051c99": {
+            "text": "Gehiago"
+        },
+        "fdf8ef9fa133d1852bef33c7c85144cb": {
+            "text": "Hainbat modu daude eremu honetan front-end edizioa gaitzeko. Aukeratzen duzun bidea aukeratzen duzula, front-end edizioa erabiltzaileak orrialderako eta eremurako baimen egokiak dituenean bakarrik agertuko da."
+        },
+        "4cb305eca1333573edc880819fc7c977": {
+            "text": "Beharrezko baimenak orrialdeak editatzea eta front-endean orrialdeak editatzea dira"
+        },
+        "5e7f95d663a3711b9965a6fa8707ef6f": {
+            "text": "Eremu bat editagarria denean, gainetik pasatzean testuinguruko sagu-kurtsorea erakusten du orokorraren ordez. Eremua front-endean editatzeko, **klik bikoitza** egin behar duzu gainean."
+        },
+        "17dc7a031f9540dbeb3cf9e10a7a1ebf": {
+            "text": "Aukera hau ez da bateragarria eremu honekin."
+        },
+        "5f858c76077c44036b1442243b30ac34": {
+            "text": "A aukera: Edizio automatikoa"
+        },
+        "88dad1b60aca7105bd5e7e185fa221ec": {
+            "text": "Eremuaren balio formateatua $page orrialdetik lortzen denean, editagarria izango da inolako markatze-koderik edo koderik idatzi beharrik gabe. Hori bai, erabiltzaileak editatzeko baimena duela suposatuta."
+        },
+        "f1206f9fadc5ce41694f69129aecac26": {
+            "text": "Konfiguratu"
+        },
+        "c214147662040e46e52c3cd0006a1122": {
+            "text": "Aukera hau GAITUTA dago eremu honetarako."
+        },
+        "c4755719068ffa0049bab373cee32aef": {
+            "text": "B aukera: API metodoaren deia"
+        },
+        "b4da834069eb28c98cdf74c0dd7179d3": {
+            "text": "Erabili $page->edit(\"%1$s\"); $page->%2$s-ren ordez; balioa erakutsi nahi duzunean."
+        },
+        "a88ea479a9d66a019262dbfd5b4879b7": {
+            "text": "Honako sintaxi-aukera hauetako edozein onartzen da (hautatu bat). \"1001\" edozein orrialde-ID edo bide-izen izan daiteke, eta \"...\" edozein markatze edo kode izan daiteke, normalean eremu-balioa sortzen den lekuan."
+        },
+        "48f403566075715027bd7fc9e1902cbc": {
+            "text": "C aukera: Gehitu HTML edizio-etiketak eskualde editagarri bat sortzeko"
+        },
+        "ee885b8843c6c111129d0eaca536bbbe": {
+            "text": "D aukera: Gehitu HTML edizio-atributuak lehendik dagoen markatze-etiketari eskualde editagarri bat sortzeko"
+        },
+        "0e060a7eca98daf0e3c2e5280319e907": {
+            "text": "Behean erakusten den div etiketa zure eskualde editagarria inguratzen duen lehendik dagoen edozein HTML etiketa izan daiteke."
+        },
+        "5c23fae6f3e37e699b6663a4fa6dbf08": {
+            "text": "Kontuan izan edizio-atributuak erabiltzean editore modala erabiltzen dela beti. Beste aukera guztiek lineako editorea erabiliko dute onartzen denean."
+        }
+    }
+}

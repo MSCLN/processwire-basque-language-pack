@@ -1,0 +1,144 @@
+{
+    "file": "wire\/modules\/Fieldtype\/FieldtypeRepeater\/config.php",
+    "textdomain": "wire--modules--fieldtype--fieldtyperepeater--config-php",
+    "translations": {
+        "cb2d417d536ac6b6d8668d272b28ca47": {
+            "text": "\"%s\" errepikatzailearen eremuak \"bakarrik beharrezkoa baldin eta\" mendekotasun-ezarpena du, eta hori ez da onartzen errepikatzaile-eremuetan."
+        },
+        "5719e7cb7b73c9e6a4b7f3f49b9fd805": {
+            "text": "Gehitu eremuak errepikatzaile honi \"xehetasunak\" fitxan."
+        },
+        "f41ae5ce37aeed3613288bb8c0cc3489": {
+            "text": "Definitu errepikatzaile honek erabiltzen dituen eremuak. Eremuak nahi duzun ordenean arrastatu eta jaregin ditzakezu."
+        },
+        "6daa35fd97a645b8e37cae080eab3de9": {
+            "text": "Gehitu eremua"
+        },
+        "ebfc6d0dd40c27dd753e7e6dfbf18dd2": {
+            "text": "Errepikatzaile-elementuen etiketak"
+        },
+        "66a81e26ad18214b582553f4d33030f2": {
+            "text": "Sartu orrialde-editorean errepikatzailearen etiketarako erabili nahi duzun eremuaren izena, edo utzi hutsik automatikoki sortzeko."
+        },
+        "699a4d80b29a2b87e8bea7946afebe8e": {
+            "text": "Hainbat eremu erabiltzeko, edo zure formatu-katea zehazteko, inguratu eremuen izenak {kortxete} artean."
+        },
+        "c5e90fa5edbe00c619ca4d69c3692627": {
+            "text": "Etiketa bakoitzarekin errepikatzailearen indize-zenbakia sartzeko, gehitu \"#n\" formatu-katearen zerbaitetan."
+        },
+        "4c95bcccf333bef2208b02fbd212af55": {
+            "text": "Adibidea: #n: {title}"
+        },
+        "d347b63bb97431df68506ea3059be495": {
+            "text": "Elementu berria gehitzeko etiketa"
+        },
+        "db9d65ca0ad208926207fbf99636b1f4": {
+            "text": "Sartu \"Gehitu elementu berria\" testurako\/botoirako erabili nahi duzun etiketa, edo utzi hutsik lehenetsia erabiltzeko."
+        },
+        "ef9eb3b1c72a3d00e09495aa7ecf195a": {
+            "text": "Errepikatzaile-elementuaren ikusgarritasuna editorean"
+        },
+        "e420623b25fa348e2155e3e2bdbf5620": {
+            "text": "Errepikatzailearen elementuak irekita edo tolestuta egon daitezke (klika egin behar da irekitzeko). Tolestutako modua erosoagoa da elementu guztiak batera ordenatzeko eta ikusteko."
+        },
+        "c2d450307945339defec74620dd295d2": {
+            "text": "Elementu berriak irekita, lehendik daudenak tolestuta (gomendatua kasu gehienetarako)"
+        },
+        "0905199ed34fceff86e31adf81cbc702": {
+            "text": "Elementuak beti irekita (lehendik dauden elementuen karga dinamikoa desgaitzen du)"
+        },
+        "83a9d92f04fe2ce7f34ad4e7070c61aa": {
+            "text": "Elementuak beti tolestuta"
+        },
+        "1c1fc75d282666eeffc288a4d82594ba": {
+            "text": "Karga dinamikoko errepikatzailea (AJAX) editorean"
+        },
+        "78385cca5a362b333c60753b2fcf6e40": {
+            "text": "Zer elementu kargatu behar dira dinamikoki AJAXekin orrialde-editorean? Errepikatzaileak karga dinamikoarekin funtzionatzen ez duen eremu bat erabiltzen duela aurkitzen baduzu, baliteke funtzio hau desgaitu behar izatea."
+        },
+        "18e57decad6ecfd57b1231426deb7f2d": {
+            "text": "Lehendik dauden artikuluak eta berriak (gomendagarria, batez ere ARTIKULU ASKO izan ditzaketen errepikatzaileetarako)"
+        },
+        "e8b8b3345ab0076aaef6c21cd7ca5b79": {
+            "text": "Artikulu berriak bakarrik (egokia artikulu gutxi izango dituzten errepikatzaileetarako)"
+        },
+        "d15305d7a4e34e02489c74a5ef542f36": {
+            "text": "Desgaituta"
+        },
+        "2db718f06a27de2a35a889b205ef0bb4": {
+            "text": "Gogoratu errepikatzailearen zer elementu dauden irekita?"
+        },
+        "031e3292fe279734b454896226066dfc": {
+            "text": "Hautatutakoan, irekitako errepikatzaile-elementuek irekita jarraituko dute orrialde-editorea gorde edo kargatu ondoren (erabiltzaileak ixten ez baditu behintzat)."
+        },
+        "65f6a551619120fdc79329b66ab6c1fd": {
+            "text": "Errepikatzailearen elementu zaharrak\/erabili gabeak ezabatu?"
+        },
+        "9c539ab2317d7056d5d664b083557796": {
+            "text": "Errepikatzailearen %d elementu zahar\/erabili gabe daude; markatu lauki hau ezabatzeko."
+        },
+        "2878ed508d1b136f7b170f593c0ff00f": {
+            "text": "Errepikatzaile-elementu bat zahartzat hartzen da gutxienez 3 egun baditu eta oraindik bete edo argitaratu ez bada."
+        },
+        "8c4f6c33cbae4831021c3dc17c991a23": {
+            "text": "Desgaitu AJAX editorean elementuak gehitzeko"
+        },
+        "78f74cbd5e74d0a401b6e91e2d11e812": {
+            "text": "Lehenetsita, \"Gehitu elementua\" estekan klik egitean errepikatzaile-elementu berria kargatuko da AJAX bidez, eta horrek esperientzia gardenagoa eskaintzen du. Baina baliteke eremu batzuk horrekin bateragarriak ez izatea. Markatu lauki hau elementuak gehitzeko AJAX desgaitzeko."
+        },
+        "028dbbda0ea85c6b4ff5f2c9b38495de": {
+            "text": "Errepikatzailearen elementu berriak editatzeko prest"
+        },
+        "903d3f840b615b110dd712afd0132f5f": {
+            "text": "Orrialdeko editatzeko prest dauden elementuen kopurua (argitaratu gabeak), elementu berri gisa erabiltzeko renderizatuta mantentzeko."
+        },
+        "e7fa825f7b362804c946096d4856f5ab": {
+            "text": "0 ezartzen bada, elementu berriak beharren arabera bakarrik sortuko dira. Hori da doikuntzarik eraginkorrena."
+        },
+        "0130612d3e112f71601647fe1201aeda": {
+            "text": "1 edo handiagoa ezartzen bada, elementu berri asko editatzeko prest egongo dira \"gehitu elementua\" sakatu bezain laster. Horrek gehiketak azkartzen ditu."
+        },
+        "06f7e37d7cc093483d98d11772f75837": {
+            "text": "Errepikatzailearen gehieneko elementu kopurua"
+        },
+        "9175b33ed3085ade32188d58a242e0bc": {
+            "text": "Baimendutako gehieneko errepikatzaile-elementu kopurua."
+        },
+        "8db1e9fd86969c9e9ee4c09365c260a6": {
+            "text": "0 ezartzen bada, ez da gehieneko mugarik egongo."
+        },
+        "f29a8c723be64c58c0e9f4cbd6c32a88": {
+            "text": "1 ezartzen bada, eremu honek [Orrialdea] elementu bakar gisa jokatuko du, [PageArray] elementu anitzen ordez."
+        },
+        "66eb0d45c43394f51bdb0397febc5b4f": {
+            "text": "Kontuan izan outputFormatting desgaituta dagoenean beti PageArray bezala jokatuko duela, hemen ezarritakoa edozein dela ere."
+        },
+        "8c50c81f9df1bb1d4bc5689f9a6e7204": {
+            "text": "Errepikatzaile mota"
+        },
+        "cb1f0ec5795fd6ab9a2e980b428cfff5": {
+            "text": "'Atxikita' dagoenean, errepikatzaileak bere txantiloia eta guraso-orria kudeatuko ditu, zuk horretan pentsatu beharrik gabe."
+        },
+        "e3d6af2ddc6a90779dd75a3f9c753d7f": {
+            "text": "'Bereizita' dagoenean, errepikatzailearen orrialde nagusia eta txantiloia nahi duzun bezala mugitu eta aldatu ditzakezu."
+        },
+        "77e23d8e1ff8e93bfc6e188f62e409bd": {
+            "text": "Kontuan izan, behin bereizita, ProcessWirek ez duela gurasoa edo txantiloia ezabatuko eremua ezabatzen bada."
+        },
+        "1f8c0e21410e1c136bf780fc141b35ae": {
+            "text": "\"%1$s\" eremua \"%2$s\" errepikatzailera gehitu da"
+        },
+        "f54c2540ded6390c6328b2838850482d": {
+            "text": "\"%1$s\" eremua \"%2$s\" errepikatzaitik kendu da"
+        },
+        "27dafd7f7794d09bc001fc0acac8e1ad": {
+            "text": "Errepikatzailearen elementu zahar\/erabili gabe %d ezabatuta"
+        },
+        "0fe1cc90d79ebfffb11a259cc05d406d": {
+            "text": "%s orrialde nagusia bereizita dago orain, eta mugitu edo aldatu daiteke."
+        },
+        "678e17a04cd1c42a28cc8a9eff4f60c0": {
+            "text": "Errepikatzaile-eremuak"
+        }
+    }
+}
